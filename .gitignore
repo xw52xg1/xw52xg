@@ -1,0 +1,4 @@
+# Local render studio, inputs and private viewing copies — never publish.
+/.cache/
+/.atelier/
+/放映/

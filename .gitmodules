@@ -1,0 +1,24 @@
+[submodule "craft-anything"]
+	path = upstream/craft-anything
+	url = https://github.com/storytold/craft-anything.git
+	shallow = true
+[submodule "rea-video"]
+	path = upstream/rea-video
+	url = https://github.com/JuneYaooo/rea-video.git
+	shallow = true
+[submodule "remotion"]
+	path = upstream/remotion
+	url = https://github.com/remotion-dev/remotion.git
+	shallow = true
+[submodule "hyperframes"]
+	path = upstream/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+	shallow = true
+[submodule "Pixelle-Video"]
+	path = upstream/Pixelle-Video
+	url = https://github.com/ATH-MaaS/Pixelle-Video.git
+	shallow = true
+[submodule "stickman-video-director"]
+	path = upstream/stickman-video-director
+	url = https://github.com/kaomei/stickman-video-director.git
+	shallow = true
