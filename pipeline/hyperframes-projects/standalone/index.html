@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, height=720" />
+  <link rel="stylesheet" href="assets/fonts/noto-sans-sc.css" />
+  <script src="assets/gsap.min.js"></script>
+  <style>
+    @font-face { font-family: 'Jet'; src: url('assets/fonts/JetBrainsMono-Regular.ttf') format('truetype'); }
+    :root { --ink:#111522; --acid:#d9ff57; --blue:#4255f5; --paper:#f4f0e7; --coral:#ff715b; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html,body { width:1280px; height:720px; overflow:hidden; background:var(--acid); font-family:'Noto Sans SC',sans-serif; }
+    #stage { position:relative; width:1280px; height:720px; overflow:hidden; }
+    .clip { position:absolute; inset:0; width:1280px; height:720px; overflow:hidden; }
+    .mono { font-family:'Jet',monospace; }
+    .grid { position:absolute; inset:0; opacity:.14; background-image:linear-gradient(currentColor 1px,transparent 1px),linear-gradient(90deg,currentColor 1px,transparent 1px); background-size:56px 56px; }
+    .chrome { position:absolute; z-index:30; left:44px; right:44px; top:28px; display:flex; justify-content:space-between; align-items:center; font-size:13px; letter-spacing:1px; }
+    .badge { border:1.5px solid currentColor; border-radius:99px; padding:7px 13px; }
+    .foot { position:absolute; z-index:30; left:44px; right:44px; bottom:24px; font-size:12px; }
+    .foot-line { display:flex; justify-content:space-between; margin-bottom:9px; opacity:.72; }
+    .rail { height:4px; background:currentColor; opacity:.18; overflow:hidden; border-radius:4px; }
+    #bar { height:100%; width:100%; background:var(--blue); transform-origin:left; }
+    .dom-card { position:absolute; width:330px; height:138px; border:3px solid var(--ink); border-radius:20px; background:var(--paper); box-shadow:9px 10px 0 var(--ink); padding:18px 22px; font-size:22px; font-weight:700; }
+    .track { position:absolute; left:250px; right:64px; height:76px; display:flex; align-items:center; gap:12px; }
+    .track-label { position:absolute; left:-174px; width:145px; color:#a9b6cf; font-size:14px; }
+    .block { height:58px; border-radius:10px; display:flex; align-items:center; padding:0 18px; color:var(--ink); font-size:15px; font-weight:700; transform-origin:left; white-space:nowrap; }
+    #s3 li { list-style:none; font-size:25px; font-weight:800; padding:17px 0; border-bottom:1px solid #11152222; display:flex; justify-content:space-between; }
+  </style>
+</head>
+<body>
+<div id="stage" data-composition-id="html_editor" data-start="0" data-duration="10" data-width="1280" data-height="720" data-fps="24">
+  <section id="scene1" class="clip" data-start="0" data-duration="2.8" data-track-index="0" style="background:var(--acid);color:var(--ink)">
+    <div class="grid"></div>
+    <div style="position:absolute;left:58px;top:112px">
+      <div id="s1-kicker" class="mono" style="font-size:15px;letter-spacing:1.8px">HYPERFRAMES · HTML TO MP4</div>
+      <div id="word-write" class="mono" style="font-size:142px;line-height:1.02;font-weight:700;letter-spacing:-9px;margin-top:28px">WRITE</div>
+      <div id="word-html" class="mono" style="font-size:156px;line-height:1;color:var(--blue);font-weight:700;letter-spacing:-10px">HTML.</div>
+      <div id="s1-cn" style="font-size:28px;font-weight:800;margin-top:32px">把 DOM 变成可编辑轨道。</div>
+    </div>
+    <div style="position:absolute;left:785px;top:128px;width:420px;height:500px">
+      <div id="card1" class="dom-card" style="left:20px;top:0;transform:rotate(3deg);background:var(--coral)"><span class="mono" style="font-size:14px">01 / STRUCTURE</span><div style="margin-top:24px">&lt;section&gt;镜头&lt;/section&gt;</div></div>
+      <div id="card2" class="dom-card" style="left:-10px;top:160px;transform:rotate(-3deg);background:var(--paper)"><span class="mono" style="font-size:14px">02 / STYLE</span><div style="margin-top:24px">.title { color: blue; }</div></div>
+      <div id="card3" class="dom-card" style="left:42px;top:320px;transform:rotate(2deg);background:var(--blue);color:white"><span class="mono" style="font-size:14px">03 / MOTION</span><div style="margin-top:24px">tl.seek(frame)</div></div>
+    </div>
+  </section>
+
+  <section id="scene2" class="clip" data-start="2.8" data-duration="3.5" data-track-index="0" style="background:#101626;color:white">
+    <div class="grid" style="color:#8295ff;opacity:.11"></div>
+    <div style="position:absolute;left:58px;top:98px">
+      <div class="mono" style="font-size:14px;color:var(--acid);letter-spacing:1.6px">SEEKABLE DOM TIMELINE</div>
+      <div style="font-size:51px;font-weight:900;letter-spacing:-2px;margin-top:13px">一页 HTML，四条可编辑轨道。</div>
+    </div>
+    <div style="position:absolute;left:0;right:0;top:214px;height:340px">
+      <div class="track" style="top:0"><span class="track-label mono">01 · TEXT</span><div id="tr1a" class="block mono" style="width:330px;background:var(--acid)">&lt;h1&gt;标题进入&lt;/h1&gt;</div><div id="tr1b" class="block mono" style="width:220px;background:#f4f0e7">字幕对齐 ↗</div></div>
+      <div class="track" style="top:82px"><span class="track-label mono">02 · SHAPE</span><div id="tr2a" class="block mono" style="width:215px;background:var(--coral)">clip-path</div><div id="tr2b" class="block mono" style="width:390px;background:var(--acid)">scale · x · rotate · ease</div></div>
+      <div class="track" style="top:164px"><span class="track-label mono">03 · MEDIA</span><div id="tr3a" class="block mono" style="width:480px;background:#8da0ff">video / image / SVG / canvas</div></div>
+      <div class="track" style="top:246px"><span class="track-label mono">04 · AUDIO</span><div id="tr4a" class="block mono" style="width:570px;background:#f4f0e7">♪ original-score.wav ─────────────────────</div></div>
+      <div id="playhead" style="position:absolute;top:-12px;bottom:-4px;left:250px;width:3px;background:var(--coral);box-shadow:0 0 18px var(--coral)"><span style="position:absolute;top:-4px;left:-6px;width:15px;height:15px;border-radius:50%;background:var(--coral)"></span></div>
+    </div>
+    <div style="position:absolute;left:58px;bottom:76px;font-size:20px;color:#b8c5dc">修改一个词、一段动画或一个镜头，不必重做整条片。</div>
+  </section>
+
+  <section id="scene3" class="clip" data-start="6.3" data-duration="3.7" data-track-index="0" style="background:var(--paper);color:var(--ink)">
+    <div class="grid" style="opacity:.08"></div>
+    <div style="position:absolute;left:58px;top:118px;width:630px">
+      <div class="mono" style="font-size:14px;letter-spacing:1.5px;color:var(--blue)">DETERMINISTIC LOCAL RENDER</div>
+      <div style="font-size:58px;line-height:1.15;font-weight:900;letter-spacing:-2px;margin-top:18px">写 HTML，<br/>直接交付<span style="color:var(--blue)">视频。</span></div>
+      <div style="display:flex;align-items:baseline;gap:24px;margin-top:28px"><span id="seconds" class="mono" style="font-size:104px;font-weight:700;letter-spacing:-7px">10.0s</span><span class="mono" style="font-size:52px;color:var(--blue);font-weight:700">MP4</span></div>
+      <div class="mono" style="font-size:14px;color:#566078;margin-top:12px">1280×720 · 24 FPS · H.264 / AAC</div>
+    </div>
+    <div style="position:absolute;right:58px;top:145px;width:450px">
+      <ul id="s3"><li>无需 React <span class="mono" style="color:var(--blue)">HTML FIRST</span></li><li>逐帧可寻址 <span class="mono" style="color:var(--blue)">SEEK(t)</span></li><li>本地确定性渲染 <span class="mono" style="color:var(--blue)">FRAME ✓</span></li></ul>
+      <div style="margin-top:32px;height:150px;border-radius:22px;background:var(--blue);color:white;padding:24px;display:flex;align-items:center;justify-content:space-between;box-shadow:10px 11px 0 var(--ink);border:3px solid var(--ink)"><div><div class="mono" style="font-size:12px;opacity:.72">RENDERED FRAME</div><div id="frame-number" class="mono" style="font-size:48px;margin-top:6px">240</div></div><div style="width:72px;height:72px;border-radius:50%;background:var(--acid);border:3px solid var(--ink);display:grid;place-items:center;color:var(--ink);font-size:30px">▶</div></div>
+    </div>
+  </section>
+
+  <audio id="original-score" data-start="0" data-duration="10" data-track-index="1" data-volume="0.82" src="assets/audio.wav"></audio>
+
+  <div id="chrome" class="chrome mono"><span>SIX REPOS / ONE PIPELINE</span><span class="badge">04 · HyperFrames</span></div>
+  <div id="footer" class="foot mono"><div class="foot-line"><span>REAL HYPERFRAMES CLI 0.10.36 · LOCAL GSAP · TELEMETRY OFF</span><span id="timecode">00.00s / 10s</span></div><div class="rail"><div id="bar"></div></div></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused:true });
+  tl.fromTo('#s1-kicker',{opacity:0,y:14},{opacity:1,y:0,duration:.35,ease:'power3.out'},0);
+  tl.fromTo('#word-write',{opacity:0,x:-90},{opacity:1,x:0,duration:.65,ease:'power4.out'},.08);
+  tl.fromTo('#word-html',{opacity:0,y:95},{opacity:1,y:0,duration:.62,ease:'power4.out'},.20);
+  tl.fromTo('#s1-cn',{opacity:0,y:20},{opacity:1,y:0,duration:.3,ease:'power3.out'},.24);
+  tl.fromTo(['#card1','#card2','#card3'],{opacity:0,x:150},{opacity:1,x:0,duration:.55,stagger:.14,ease:'power4.out'},.30);
+  tl.fromTo('#scene2 > div:nth-child(2)',{opacity:0,y:24},{opacity:1,y:0,duration:.4,ease:'power3.out'},2.82);
+  tl.fromTo(['#tr1a','#tr1b','#tr2a','#tr2b','#tr3a','#tr4a'],{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:.55,stagger:.11,ease:'power3.inOut'},2.95);
+  tl.fromTo('#playhead',{x:0},{x:835,duration:3.15,ease:'none'},2.98);
+  tl.fromTo('#scene3 > div:nth-child(2)',{opacity:0,x:-35},{opacity:1,x:0,duration:.48,ease:'power4.out'},6.32);
+  tl.fromTo('#s3 li',{opacity:0,x:45},{opacity:1,x:0,duration:.4,stagger:.12,ease:'power3.out'},6.50);
+  tl.fromTo('#bar',{scaleX:0},{scaleX:1,duration:10,ease:'none'},0);
+  const clock = { t:0 };
+  tl.to(clock,{t:10,duration:10,ease:'none',onUpdate:()=>{
+    document.getElementById('timecode').textContent = clock.t.toFixed(2).padStart(5,'0') + 's / 10s';
+    document.getElementById('frame-number').textContent = String(Math.min(239,Math.floor(clock.t*24))).padStart(3,'0');
+  }},0);
+  // Keep top and footer legible when the editorial ground changes.
+  const chrome = document.getElementById('chrome');
+  const footer = document.getElementById('footer');
+  const bar = document.getElementById('bar');
+  tl.set([chrome,footer],{color:'#f4f0e7'},2.8);
+  tl.set(bar,{backgroundColor:'#d9ff57'},2.8);
+  tl.set([chrome,footer],{color:'#111522'},6.3);
+  tl.set(bar,{backgroundColor:'#4255f5'},6.3);
+  window.__timelines['html_editor'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

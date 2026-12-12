@@ -1,0 +1,68 @@
+{
+  "schema": "six-repo-analysis-summary/1",
+  "source": "remotion.mp4",
+  "sourceSha256": "de617571dc0261fbbaab08716bcf06073eadd67db1595964f287e6e1707bc668",
+  "duration": 8.0,
+  "shotCount": 3,
+  "fps": 24.0,
+  "width": 1280,
+  "height": 720,
+  "overallConfidence": 0.925,
+  "vlm": "off · tools-only",
+  "review": "Arena.ai Agent · 3/3 shots",
+  "storyboard": "analysis/storyboard.jpg",
+  "shots": [
+    {
+      "id": "S001",
+      "upstreamId": "shot_001",
+      "start": 0.0,
+      "end": 2.667,
+      "label": "code_render",
+      "labelZh": "代码/模板渲染",
+      "confidence": 0.929,
+      "thumbnail": "analysis/shot_001.jpg",
+      "description": "深色轨道、实时帧计数与中文标题入场",
+      "narrativeRole": "hook",
+      "evidence": [
+        "深海军蓝细网格背景上，左侧中文标题与说明文字从下方进入后稳定停留；右侧三组纯色椭圆线框围绕居中的三位帧计数器旋转。",
+        "大标题、圆角卡片、1px 网格与轨道线均为边缘稳定的矢量排版；没有真实摄影材质、人物或 AI 形变，属于参数驱动的 React/代码动态图形。"
+      ]
+    },
+    {
+      "id": "S002",
+      "upstreamId": "shot_002",
+      "start": 2.667,
+      "end": 5.5,
+      "label": "code_render",
+      "labelZh": "代码/模板渲染",
+      "confidence": 0.931,
+      "thumbnail": "analysis/shot_002.jpg",
+      "description": "React 代码卡与四条时间线同步推进",
+      "narrativeRole": "info",
+      "evidence": [
+        "2.67 秒硬切为高饱和蓝色网格背景，左侧逐行出现 Remotion/React 代码卡，右侧浅色卡片内的 TITLE、GRAPHICS、VIDEO、AUDIO 四条轨道依次增长。",
+        "播放头与时间读数同步变化，文字保持清晰稳定；这是代码片段和时间轴示意图的程序化入场，不是桌面录屏。"
+      ]
+    },
+    {
+      "id": "S003",
+      "upstreamId": "shot_003",
+      "start": 5.5,
+      "end": 8.0,
+      "label": "code_render",
+      "labelZh": "代码/模板渲染",
+      "confidence": 0.913,
+      "thumbnail": "analysis/shot_003.jpg",
+      "description": "六张变量卡片依次弹入，演示批量输出",
+      "narrativeRole": "payoff",
+      "evidence": [
+        "5.50 秒硬切为米白纸面背景，顶部是 1 × COMPONENT → ∞ VIDEOS 的代码式大标题；下方六张 episode 卡片按顺序从下方弹入。",
+        "每张卡片内部的几何圆形/圆角方块持续旋转并轻微位移，文字与布局始终稳定；是模板化批量输出示意，而非应用界面录制。"
+      ]
+    }
+  ],
+  "knownSourceCorrections": [
+    "BGM 是本项目用 NumPy 确定性合成的原创音轨，不是现成曲库音乐；上游报告中的来源仅为其概率推断。",
+    "本次禁用外部 VLM、OCR 与 ASR；三个镜头均由 Agent 查看故事板、逐镜联系表后复核。"
+  ]
+}

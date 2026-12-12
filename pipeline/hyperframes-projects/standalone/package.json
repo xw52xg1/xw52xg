@@ -1,0 +1,10 @@
+{
+  "name": "hyperframes-standalone-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "../../node_modules/.bin/hyperframes preview .",
+    "check": "../../node_modules/.bin/hyperframes check .",
+    "render": "../../node_modules/.bin/hyperframes render . --fps 24 --output ../../out/04_hyperframes_html-to-mp4.mp4"
+  }
+}

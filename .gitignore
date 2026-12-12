@@ -1,0 +1,32 @@
+# Dependencies and local runtimes
+node_modules/
+.venv/
+.tools/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Generated video frames, renders, and temporary media
+deliverables/
+pipeline/out/
+pipeline/.cache/
+pipeline/public/fonts/
+pipeline/public/audio/
+pipeline/public/vendor/
+pipeline/hyperframes-projects/*/assets/fonts/
+pipeline/hyperframes-projects/*/assets/*.wav
+pipeline/hyperframes-projects/*/assets/gsap.min.js
+pipeline/public/clips/
+pipeline/public/analysis/
+pipeline/hyperframes-projects/*/.hyperframes/
+pipeline/hyperframes-projects/*/out/
+pipeline/stickman-projects/*/output/
+pipeline/public/covers/
+*.log
+
+# OS / editor
+.DS_Store

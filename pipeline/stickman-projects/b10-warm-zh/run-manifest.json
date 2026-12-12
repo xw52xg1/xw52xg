@@ -1,0 +1,55 @@
+{
+  "schema": "stickman-b10-localization-run/1",
+  "upstream": "kaomei/stickman-video-director@638c095e301c4836c9d498816b77746dee65510e",
+  "upstreamSource": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source",
+  "route": "B · Code Engine / B10 project-local Python + Pillow + NumPy + FFmpeg",
+  "scope": "Chinese localization of the upstream warm landscape sample; not a new story",
+  "changes": [
+    "1280x720 / 24fps / 384 frames",
+    "Simplified Chinese semantic captions",
+    "Noto Sans CJK SC Bold",
+    "stronger top shade",
+    "pendant shifted clear of captions"
+  ],
+  "audio": {
+    "file": "audio.m4a",
+    "sha256": "ea6677a85175517bd7633daf794294d4d1ededcf402559709c91238a3578a673",
+    "compressedPayloadSha256": "3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+    "outputPayloadMatches": true,
+    "handling": "exact AAC stream copy",
+    "origin": "upstream local synthesis; no narration"
+  },
+  "outputSha256": "142354b483cefe275e62dfb1721a8e62dbff5b242e540dab8d0b6279031eb45b",
+  "technicalChecks": {
+    "h264": true,
+    "aac": true,
+    "1280x720": true,
+    "24fps": true,
+    "exactDecodedFrames": true,
+    "duration": true,
+    "zeroStart": true,
+    "audio48kStereo": true,
+    "planar420": true,
+    "under100MiB": true,
+    "fullDecodeNoErrors": true,
+    "programmeLevelWithinDeliveryRange": true,
+    "noLongSilenceOver2_5sAtMinus50dB": true,
+    "noUnintendedBlackIntervalOver0_25s": true
+  },
+  "visualInspection": {
+    "contactSheetTimesSeconds": [
+      0.3,
+      1.8,
+      4.5,
+      6.2,
+      8.9,
+      10.3,
+      11.4,
+      12.3,
+      15.6
+    ],
+    "fullSizeFinalFrame": true
+  },
+  "creativeAcceptance": "pending: full original-speed independent playback/listening gates and user review not claimed",
+  "deliveryState": "local_candidate / pending_user_review"
+}

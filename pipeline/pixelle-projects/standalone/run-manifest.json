@@ -1,0 +1,51 @@
+{
+  "schema": "pixelle-local-run/1",
+  "upstream": "ATH-MaaS/Pixelle-Video@848b054e",
+  "template": "third_party/Pixelle-Video/templates/1920x1080/image_wide_darktech.html",
+  "templateSha256": "64a6613d006239a123ef4f52a3e155586b2fe25f2fb33323473d06a01b6a0daa",
+  "actualCalls": [
+    "HTMLFrameGenerator.generate_frame × 4 (local Chromium executable injected)",
+    "VideoService.create_video_from_image × 4 (fps=24)",
+    "VideoService.concat_videos(method=demuxer, bgm_path=original score, bgm_volume=0.82, bgm_mode=once)",
+    "FFmpeg delivery normalization: zero PTS, 1280x720/24fps, volume=2.0 to compensate upstream equal-weight amix with silent picture audio"
+  ],
+  "externalApiCalls": 0,
+  "llmUsed": false,
+  "upstreamFrameSize": [
+    1920,
+    1080
+  ],
+  "deliveryFrameSize": [
+    1280,
+    720
+  ],
+  "scenes": [
+    {
+      "title": "先拆，再做。",
+      "text": "rea-video 把参考片<br/>拆成 3 个可复核镜头",
+      "badge": "01 / EVIDENCE",
+      "accent": "#aa8cff"
+    },
+    {
+      "title": "文案进模板。",
+      "text": "固定中文内容<br/>无需 LLM 也能离线排版",
+      "badge": "02 / TEMPLATE",
+      "accent": "#78f6c2"
+    },
+    {
+      "title": "页面变分镜。",
+      "text": "Playwright 逐镜截图<br/>统一尺寸、节奏与字幕",
+      "badge": "03 / FRAMES",
+      "accent": "#6c8cff"
+    },
+    {
+      "title": "四镜汇成片。",
+      "text": "VideoService 拼接混音<br/>交付 10 秒 H.264 / AAC",
+      "badge": "04 / ASSEMBLY",
+      "accent": "#ffd166"
+    }
+  ],
+  "output": "pipeline/out/05_pixelle-video_html-pipeline.mp4",
+  "outputSha256": "5da4d3f702a434a126c9e422dd1766499f0d0bfffaa0b77e0dc40b3c2764e6ac",
+  "contactSheet": "pipeline/out/05_pixelle-video_contact-sheet.jpg"
+}

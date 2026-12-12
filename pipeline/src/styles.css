@@ -1,0 +1,22 @@
+@font-face {
+  font-family: 'JetBrains Mono Local';
+  src: url('../public/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Caveat Local';
+  src: url('../public/fonts/Caveat.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: block;
+}
+:root {
+  font-family: 'Noto Sans SC', sans-serif;
+  color: #f5f2e9;
+  background: #080d18;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.mono { font-family: 'JetBrains Mono Local', monospace; }
+.hand { font-family: 'Caveat Local', 'Noto Sans SC', cursive; }

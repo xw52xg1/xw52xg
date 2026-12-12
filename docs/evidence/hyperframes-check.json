@@ -1,0 +1,352 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/xw52xg/pipeline/hyperframes-projects/standalone/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/xw52xg/pipeline/hyperframes-projects/standalone/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene3",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/xw52xg/pipeline/hyperframes-projects/standalone/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 10,
+    "samples": [
+      0.556,
+      1.667,
+      2.778,
+      3.889,
+      5,
+      6.111,
+      7.222,
+      8.333,
+      9.444,
+      9.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.556,
+      2.778,
+      5,
+      7.222,
+      9.444
+    ],
+    "checked": 81,
+    "passed": 81
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 22 text elements stay under it for 0.5 s or more, the smallest \"REAL HYPERFRAMES CLI 0.10.36 · LOCAL ...\" at 12 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "REAL HYPERFRAMES CLI 0.10.36 · LOCAL GSAP · TELEMETRY OFF",
+        "selector": "div.foot-line > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 44,
+          "y": 667,
+          "width": 410.41,
+          "height": 16
+        },
+        "time": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0.125,
+          0.375,
+          0.625,
+          0.75,
+          2.875,
+          2.875,
+          2.875,
+          2.875,
+          3,
+          3.125,
+          3.25,
+          3.375,
+          3.5,
+          3.625,
+          3.75,
+          6.375,
+          6.5,
+          6.5
+        ],
+        "fontPx": 12,
+        "floorPx": 19,
+        "seconds": 10,
+        "elements": [
+          {
+            "selector": "div.foot-line > span:nth-of-type(1)",
+            "text": "REAL HYPERFRAMES CLI 0.10.36 · LOCAL GSAP · TELEMETRY OFF",
+            "fontPx": 12,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "#timecode",
+            "text": "00.00s / 10s",
+            "fontPx": 12,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "#scene3 > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "RENDERED FRAME",
+            "fontPx": 12,
+            "time": 6.375,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#chrome > span:nth-of-type(1)",
+            "text": "SIX REPOS / ONE PIPELINE",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "span.badge",
+            "text": "04 · HyperFrames",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 10
+          },
+          {
+            "selector": "#card1 > span:nth-of-type(1)",
+            "text": "01 / STRUCTURE",
+            "fontPx": 14,
+            "time": 0.375,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#card2 > span:nth-of-type(1)",
+            "text": "02 / STYLE",
+            "fontPx": 14,
+            "time": 0.625,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#card3 > span:nth-of-type(1)",
+            "text": "03 / MOTION",
+            "fontPx": 14,
+            "time": 0.75,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#scene2 > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · TEXT",
+            "fontPx": 14,
+            "time": 2.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#scene2 > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02 · SHAPE",
+            "fontPx": 14,
+            "time": 2.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#scene2 > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03 · MEDIA",
+            "fontPx": 14,
+            "time": 2.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#scene2 > div:nth-of-type(3) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "04 · AUDIO",
+            "fontPx": 14,
+            "time": 2.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#scene2 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "SEEKABLE DOM TIMELINE",
+            "fontPx": 14,
+            "time": 3,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#scene3 > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "DETERMINISTIC LOCAL RENDER",
+            "fontPx": 14,
+            "time": 6.5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#scene3 > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "1280×720 · 24 FPS · H.264 / AAC",
+            "fontPx": 14,
+            "time": 6.5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s1-kicker",
+            "text": "HYPERFRAMES · HTML TO MP4",
+            "fontPx": 15,
+            "time": 0.125,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#tr1a",
+            "text": "<h1>标题进入</h1>",
+            "fontPx": 15,
+            "time": 3.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#tr1b",
+            "text": "字幕对齐 ↗",
+            "fontPx": 15,
+            "time": 3.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#tr2a",
+            "text": "clip-path",
+            "fontPx": 15,
+            "time": 3.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#tr2b",
+            "text": "scale · x · rotate · ease",
+            "fontPx": 15,
+            "time": 3.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#tr3a",
+            "text": "video / image / SVG / canvas",
+            "fontPx": 15,
+            "time": 3.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#tr4a",
+            "text": "♪ original-score.wav ─────────────────────",
+            "fontPx": 15,
+            "time": 3.75,
+            "seconds": 2.625
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 80
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

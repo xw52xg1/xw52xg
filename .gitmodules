@@ -1,0 +1,18 @@
+[submodule "third_party/craft-anything"]
+	path = third_party/craft-anything
+	url = https://github.com/storytold/craft-anything.git
+[submodule "third_party/rea-video"]
+	path = third_party/rea-video
+	url = https://github.com/JuneYaooo/rea-video.git
+[submodule "third_party/remotion"]
+	path = third_party/remotion
+	url = https://github.com/remotion-dev/remotion.git
+[submodule "third_party/hyperframes"]
+	path = third_party/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "third_party/Pixelle-Video"]
+	path = third_party/Pixelle-Video
+	url = https://github.com/ATH-MaaS/Pixelle-Video.git
+[submodule "third_party/stickman-video-director"]
+	path = third_party/stickman-video-director
+	url = https://github.com/kaomei/stickman-video-director.git

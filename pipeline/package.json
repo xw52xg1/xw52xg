@@ -1,0 +1,44 @@
+{
+  "name": "six-repo-video-forge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible local video demonstrations for six pinned upstream repositories",
+  "scripts": {
+    "setup:fonts": "bash ../scripts/fetch_cjk_fonts.sh",
+    "setup:browser": "node scripts/setup-runtime.mjs",
+    "audio": "python3 ../scripts/generate_audio.py",
+    "typecheck": "tsc --noEmit",
+    "render:reference": "node scripts/render-remotion.mjs StandaloneRemotion",
+    "render:remotion": "node scripts/render-remotion.mjs StandaloneCraft StandaloneRea",
+    "render:pixelle": "../.venv/bin/python ../scripts/render_pixelle.py",
+    "render:stickman": "../.venv/bin/python stickman-projects/b10-warm-zh/build_landscape.py --output out/06_stickman-video-director_B10-zh.mp4",
+    "render:hyperframes": "hyperframes render hyperframes-projects/standalone --fps 24 --quality standard --low-memory-mode --output out/04_hyperframes_html-to-mp4.mp4",
+    "render:combined": "node scripts/render-remotion.mjs CombinedFilm CombinedCover",
+    "hyperframes": "hyperframes"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "2.1.2",
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@sparticuz/chromium": "158.0.1",
+    "gsap": "3.15.0",
+    "hyperframes": "0.10.36",
+    "puppeteer-core": "25.10.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "sharp": "0.35.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.9.3"
+  },
+  "optionalDependencies": {
+    "@remotion/compositor-linux-x64-gnu": "4.0.549"
+  }
+}

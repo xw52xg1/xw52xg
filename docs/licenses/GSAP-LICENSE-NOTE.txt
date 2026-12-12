@@ -1,0 +1,10 @@
+GSAP 3.15.0 license provenance
+==============================
+Installed from the npm package `gsap@3.15.0` (package-lock pinned).
+The package.json `license` field states:
+  Standard 'no charge' license: https://gsap.com/standard-license
+
+GSAP is not licensed under MIT/Apache-2.0. The local npm distribution is used only
+in the build environment to render the HyperFrames HTML timeline; its source is not
+uploaded to Google Drive. Review the standard license for any redistribution or
+commercial use outside this local demonstration.
