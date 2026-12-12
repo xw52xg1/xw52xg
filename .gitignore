@@ -1,0 +1,6 @@
+# 结果图与原始参考：只留文字记录，不进源码仓库
+google_drive/
+ref/
+out/
+work/src/
+work/manifest.json
