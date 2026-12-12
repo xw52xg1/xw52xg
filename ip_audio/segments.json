@@ -1,0 +1,146 @@
+{
+ "yier": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 0.995,
+   "dur": 0.995,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/01.wav"
+  },
+  {
+   "index": 2,
+   "start": 1.139,
+   "end": 1.958,
+   "dur": 0.819,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/02.wav"
+  },
+  {
+   "index": 3,
+   "start": 2.153,
+   "end": 2.822,
+   "dur": 0.67,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/03.wav"
+  },
+  {
+   "index": 4,
+   "start": 2.968,
+   "end": 3.739,
+   "dur": 0.771,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/04.wav"
+  },
+  {
+   "index": 5,
+   "start": 3.848,
+   "end": 4.807,
+   "dur": 0.959,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/05.wav"
+  },
+  {
+   "index": 6,
+   "start": 4.995,
+   "end": 6.077,
+   "dur": 1.082,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/06.wav"
+  },
+  {
+   "index": 7,
+   "start": 6.217,
+   "end": 7.11,
+   "dur": 0.893,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/07.wav"
+  },
+  {
+   "index": 8,
+   "start": 7.267,
+   "end": 8.161,
+   "dur": 0.894,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/08.wav"
+  },
+  {
+   "index": 9,
+   "start": 8.319,
+   "end": 9.351,
+   "dur": 1.031,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/09.wav"
+  },
+  {
+   "index": 10,
+   "start": 9.638,
+   "end": 10.66,
+   "dur": 1.022,
+   "file": "/home/user/xw52xg/ip_audio/seg/yier/10.wav"
+  }
+ ],
+ "bubu": [
+  {
+   "index": 1,
+   "start": 0.0,
+   "end": 1.138,
+   "dur": 1.138,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/01.wav"
+  },
+  {
+   "index": 2,
+   "start": 1.417,
+   "end": 2.466,
+   "dur": 1.049,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/02.wav"
+  },
+  {
+   "index": 3,
+   "start": 2.8,
+   "end": 3.86,
+   "dur": 1.06,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/03.wav"
+  },
+  {
+   "index": 4,
+   "start": 4.167,
+   "end": 5.075,
+   "dur": 0.907,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/04.wav"
+  },
+  {
+   "index": 5,
+   "start": 5.356,
+   "end": 6.433,
+   "dur": 1.077,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/05.wav"
+  },
+  {
+   "index": 6,
+   "start": 6.754,
+   "end": 7.687,
+   "dur": 0.934,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/06.wav"
+  },
+  {
+   "index": 7,
+   "start": 8.005,
+   "end": 8.929,
+   "dur": 0.924,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/07.wav"
+  },
+  {
+   "index": 8,
+   "start": 9.319,
+   "end": 10.245,
+   "dur": 0.926,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/08.wav"
+  },
+  {
+   "index": 9,
+   "start": 10.575,
+   "end": 11.53,
+   "dur": 0.955,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/09.wav"
+  },
+  {
+   "index": 10,
+   "start": 11.847,
+   "end": 13.11,
+   "dur": 1.263,
+   "file": "/home/user/xw52xg/ip_audio/seg/bubu/10.wav"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+  C 竖屏: 150/1008 帧 (17s, 8.6 fps)
+  C 竖屏: 300/1008 帧 (36s, 8.4 fps)
+  C 竖屏: 450/1008 帧 (58s, 7.7 fps)
+  C 竖屏: 600/1008 帧 (86s, 7.0 fps)
+  C 竖屏: 750/1008 帧 (113s, 6.6 fps)
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.11/concurrent/futures/process.py", line 256, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 192, in _render_one
+    img.save(out_path, "JPEG", quality=93, subsampling=0)
+  File "/usr/local/lib/python3.11/dist-packages/PIL/Image.py", line 2707, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/xw52xg/pipeline/renders/frames_C_portrait/00842.jpg'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 303, in <module>
+    main()
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 297, in main
+    info = render(args.film, args.portrait, Path(args.out), args.workers, args.limit,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 244, in render
+    for _ in ex.map(_render_one, jobs, chunksize=4):
+  File "/usr/lib/python3.11/concurrent/futures/process.py", line 597, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/xw52xg/pipeline/renders/frames_C_portrait/00842.jpg'

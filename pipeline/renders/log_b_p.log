@@ -1,0 +1,24 @@
+  B 竖屏: 150/1620 帧 (23s, 6.6 fps)
+  B 竖屏: 300/1620 帧 (48s, 6.2 fps)
+  B 竖屏: 450/1620 帧 (74s, 6.1 fps)
+  B 竖屏: 600/1620 帧 (104s, 5.8 fps)
+  B 竖屏: 750/1620 帧 (142s, 5.3 fps)
+  B 竖屏: 900/1620 帧 (165s, 5.5 fps)
+  B 竖屏: 1050/1620 帧 (181s, 5.8 fps)
+  B 竖屏: 1200/1620 帧 (197s, 6.1 fps)
+  B 竖屏: 1350/1620 帧 (224s, 6.0 fps)
+  B 竖屏: 1500/1620 帧 (250s, 6.0 fps)
+Traceback (most recent call last):
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 303, in <module>
+    main()
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 297, in main
+    info = render(args.film, args.portrait, Path(args.out), args.workers, args.limit,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/xw52xg/pipeline/tools/renderer.py", line 263, in render
+    shutil.rmtree(frames_dir)
+  File "/usr/lib/python3.11/shutil.py", line 722, in rmtree
+    onerror(os.lstat, path, sys.exc_info())
+  File "/usr/lib/python3.11/shutil.py", line 720, in rmtree
+    orig_st = os.lstat(path, dir_fd=dir_fd)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/xw52xg/pipeline/renders/frames_B_portrait'
