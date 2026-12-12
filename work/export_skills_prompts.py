@@ -11,6 +11,7 @@ import prompts as r1            # noqa: E402  第一轮：复古纸艺复刻
 import orig_prompts as r2       # noqa: E402  第二轮：纸本档案 · 淡彩压印
 import orig2_prompts as r22     # noqa: E402  第三轮：纸本档案 · 窗中光
 import orig3_prompts as r23     # noqa: E402  第四轮：纸本档案 · 窗中光（双语）
+import orig4_prompts as r24    # noqa: E402  第五轮：纸本档案 · 窗中光（签条版）
 
 OUT = os.path.join(ROOT, "skills", "prompts")
 
@@ -77,6 +78,20 @@ def main():
                     f"TYPESET\n=======\n中文竖栏：{t[1]}\n英文侧栏：{t[2]}\n纸印单字：{t[3]}\n"
                     f"索引：{key} / 10\n")
     print(f"round4-paper-window-bilingual: {len(r23.PROMPTS)} 条")
+
+    # round5：签条版，图内仍无字，右侧手撕签条 + 材料行
+    d5 = os.path.join(OUT, "round5-paper-window-slip")
+    os.makedirs(d5, exist_ok=True)
+    with open(os.path.join(d5, "_shared.txt"), "w", encoding="utf-8") as f:
+        f.write("SHARED HEAD\n===========\n" + r24.HEAD + "\n\nSHARED TAIL\n===========\n" + r24.TAIL + "\n")
+    from orig4_typeset import TEXT as T5, MATERIALS as M5
+    for key in sorted(r24.PROMPTS):
+        t = T5[key]
+        with open(os.path.join(d5, f"{key}.txt"), "w", encoding="utf-8") as f:
+            f.write(f"# round5 / {key} {t[0]}\n\n{r24.full_prompt(key)}\n\n"
+                    f"TYPESET\n=======\n中文竖栏：{t[1]}\n英文侧栏：{t[2]}\n纸印单字：{t[3]}\n"
+                    f"材料行：{M5[key][0]}（{M5[key][1]}）\n索引：{key} / 10\n")
+    print(f"round5-paper-window-slip: {len(r24.PROMPTS)} 条")
 
 
 if __name__ == "__main__":

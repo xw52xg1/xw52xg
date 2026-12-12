@@ -1,0 +1,15 @@
+# round5 / 07 凝光-金亦有记性
+
+One standalone mixed-media archive painting, extremely tall narrow vertical composition (roughly 43:96). Own visual language — a paper archive with a cut window: ground of warm oat cotton-rag paper; a torn-open window in the paper reveals a fully painted scene behind it, which gives real depth; the paper layers sit in front with soft cast shadows; translucent vellum pockets holding pressed specimens; crumbs of gold leaf; a linen-bound spine with visible stitching down one edge; small colour swatch strips and a blind-embossed hairline border; a faint frottage of woodgrain. Along the outer edge runs a pasted paper slip: a cream laid-paper label, full height, about one fifth of the width, laid over the painting with a crisp shadow under its hand-torn deckled edge; visible paper fibres, faint horizontal chain lines, one strip of striped linen tape crossing it near the top, four stitches of red thread along the torn edge, a small pressed petal and two gold crumbs at its foot. The slip is a designed band of quiet texture with generous unpainted space in its middle — never a bare flat rectangle. The paper and the slip must carry no lettering of any kind — no headlines, no labels, no numbers, no stamps, no seal, no signature, no watermark. Rendering must be warm, rich and luminous: cream and oat paper against deep umber shadow, one saturated colour story per sheet, directional warm light with soft falloff, painterly depth and clear tonal contrast. The figure is anime fan illustration in Genshin Impact style, drawn with a fine ink line, translucent watercolor wash and soft opaque gouache modelling over the face, hands and key fabric folds, so the portrait reads lush and dimensional; visible linework kept in hair and cloth; warm rim light against cool shadow; painted inside the paper window. Ningguang: long white hair pinned up with a jewelled golden hairpin, coral-red eyes, white and gold qipao with a high slit, golden nail guards; seated sideways on the window ledge, legs crossed, chin lifted, composed gaze down at the viewer.
+
+Behind the window: a high golden chamber at night, floating lanterns beyond a terrace, silk curtains, warm gold against deep lacquer shadow.
+
+Paper layer: gold leaf crumbs, pressed osmanthus, gold brocade swatch, amber wash, stitched linen spine. Colour story: gold on lacquer. Half-body or knee-up framing, face about one fifth of the frame height, large expressive eyes with detailed irises and soft eyelids, fine translucent hair strands. Full bleed to all edges, no outer frame, no UI. Keep the middle of the pasted slip calm and empty; the figure never overlaps the slip.
+
+TYPESET
+=======
+中文竖栏：金亦有记性
+英文侧栏：gold remembers every hand
+纸印单字：金
+材料行：金箔 · 桂花 · 缎片（gold leaf, osmanthus, silk swatch）
+索引：07 / 10
