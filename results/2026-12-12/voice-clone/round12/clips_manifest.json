@@ -1,0 +1,230 @@
+{
+  "source": {
+    "file": "google_drive:一二布布_第12轮_全片_竖屏.mp4",
+    "drive_file_id": "1Odjb7RY6-e9r02DpokYsPD0iDUqSFg1T",
+    "sha256": "b116dc4c9c268fe6e4a316e8d7e5793eaf84b5d96a0d7600b24bc40a2f776f72",
+    "note": "源视频未纳入 git（33MB）；BGM 无法离线分离，所有 wav 含 BGM 底，仅作 UVR5 分离前输入或人工标注训练集候选。"
+  },
+  "clips": [
+    {
+      "file": "clips/r12_01a_yier.wav",
+      "scene": 1,
+      "speaker": "一二(女)",
+      "text": "有你的信！",
+      "window": [
+        0.98,
+        2.77
+      ],
+      "duration_s": 1.79
+    },
+    {
+      "file": "clips/r12_01b_bubu.wav",
+      "scene": 1,
+      "speaker": "布布(男)",
+      "text": "装满想念！",
+      "window": [
+        2.77,
+        4.89
+      ],
+      "duration_s": 2.12
+    },
+    {
+      "file": "clips/r12_02a_yier.wav",
+      "scene": 2,
+      "speaker": "一二(女)",
+      "text": "抓住泡泡！",
+      "window": [
+        6.0,
+        7.73
+      ],
+      "duration_s": 1.73
+    },
+    {
+      "file": "clips/r12_02b_bubu.wav",
+      "scene": 2,
+      "speaker": "布布(男)",
+      "text": "抓住快乐！",
+      "window": [
+        7.95,
+        9.48
+      ],
+      "duration_s": 1.53
+    },
+    {
+      "file": "clips/r12_03a_yier.wav",
+      "scene": 3,
+      "speaker": "一二(女)",
+      "text": "开演啦！",
+      "window": [
+        10.8,
+        12.41
+      ],
+      "duration_s": 1.61
+    },
+    {
+      "file": "clips/r12_03b_bubu.wav",
+      "scene": 3,
+      "speaker": "布布(男)",
+      "text": "听众就位！",
+      "window": [
+        12.74,
+        14.89
+      ],
+      "duration_s": 2.15
+    },
+    {
+      "file": "clips/r12_04a_yier.wav",
+      "scene": 4,
+      "speaker": "一二(女)",
+      "text": "甜度够吗？",
+      "window": [
+        15.6,
+        17.76
+      ],
+      "duration_s": 2.16
+    },
+    {
+      "file": "clips/r12_04b_bubu.wav",
+      "scene": 4,
+      "speaker": "布布(男)",
+      "text": "你最甜！",
+      "window": [
+        17.95,
+        19.18
+      ],
+      "duration_s": 1.23
+    },
+    {
+      "file": "clips/r12_05a_yier.wav",
+      "scene": 5,
+      "speaker": "一二(女)",
+      "text": "读到哪里啦？",
+      "window": [
+        20.4,
+        22.42
+      ],
+      "duration_s": 2.02
+    },
+    {
+      "file": "clips/r12_05b_bubu.wav",
+      "scene": 5,
+      "speaker": "布布(男)",
+      "text": "读到喜欢你！",
+      "window": [
+        22.73,
+        26.35
+      ],
+      "duration_s": 3.62
+    },
+    {
+      "file": "clips/r12_06a_yier.wav",
+      "scene": 6,
+      "speaker": "一二(女)",
+      "text": "那朵像你！",
+      "window": [
+        26.4,
+        29.24
+      ],
+      "duration_s": 2.84
+    },
+    {
+      "file": "clips/r12_06b_bubu.wav",
+      "scene": 6,
+      "speaker": "布布(男)",
+      "text": "圆圆的呀！",
+      "window": [
+        29.77,
+        31.12
+      ],
+      "duration_s": 1.35
+    },
+    {
+      "file": "clips/r12_07a_yier.wav",
+      "scene": 7,
+      "speaker": "一二(女)",
+      "text": "玩具归位！",
+      "window": [
+        32.4,
+        34.1
+      ],
+      "duration_s": 1.7
+    },
+    {
+      "file": "clips/r12_07b_bubu.wav",
+      "scene": 7,
+      "speaker": "布布(男)",
+      "text": "我也归位！",
+      "window": [
+        34.31,
+        35.7
+      ],
+      "duration_s": 1.39
+    },
+    {
+      "file": "clips/r12_08a_yier.wav",
+      "scene": 8,
+      "speaker": "一二(女)",
+      "text": "风有点凉！",
+      "window": [
+        37.2,
+        38.84
+      ],
+      "duration_s": 1.64
+    },
+    {
+      "file": "clips/r12_08b_bubu.wav",
+      "scene": 8,
+      "speaker": "布布(男)",
+      "text": "靠近一点！",
+      "window": [
+        39.21,
+        40.63
+      ],
+      "duration_s": 1.42
+    },
+    {
+      "file": "clips/r12_09a_yier.wav",
+      "scene": 9,
+      "speaker": "一二(女)",
+      "text": "手手好冷！",
+      "window": [
+        42.0,
+        43.91
+      ],
+      "duration_s": 1.91
+    },
+    {
+      "file": "clips/r12_09b_bubu.wav",
+      "scene": 9,
+      "speaker": "布布(男)",
+      "text": "可可暖暖！",
+      "window": [
+        44.2,
+        45.51
+      ],
+      "duration_s": 1.31
+    },
+    {
+      "file": "clips/r12_10a_yier.wav",
+      "scene": 10,
+      "speaker": "一二(女)",
+      "text": "许什么愿？",
+      "window": [
+        46.8,
+        48.43
+      ],
+      "duration_s": 1.63
+    },
+    {
+      "file": "clips/r12_10b_bubu.wav",
+      "scene": 10,
+      "speaker": "布布(男)",
+      "text": "每天有你！",
+      "window": [
+        48.49,
+        52.08
+      ],
+      "duration_s": 3.59
+    }
+  ]
+}
