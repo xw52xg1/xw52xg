@@ -18,6 +18,13 @@
 - `SHA256SUMS.txt`：主要媒体、封面、联系表和 ZIP 的校验值；
 - `GITHUB.json`：分支、精确代码提交和六个上游 gitlink 的可点击地址。
 
+## 上传与远端核验
+
+- 已于 **2026-12-12** 实际上传：根目录 4 个文件，五个子目录分别为 **7 / 16 / 5 / 3 / 8** 个文件，共 **43 个交付文件**。
+- 已重新调用 Drive 列表接口逐目录核对：无分页遗漏、无重复项，文件名、父目录、字节大小和 MD5 均与最终 staging 一致。
+- Drive 已解析综合片媒体元数据为 **1280×720、47,999ms**（24fps 下 1,152 帧的毫秒取整）；本地严格视频流验收为 **48.000s / 1,152f**。
+- 根目录权限接口仅返回所有者 `user/owner`，没有 `anyone` 或 `domain` 权限；Agent 未公开分享。
+
 **不上传源码**：没有上传 `third_party/`、`pipeline/src/`、`scripts/`、`node_modules/`、`.venv/` 或任何可执行仓库源码。HTML 文件仅为 rea-video 生成的分析报告。
 
-访问权限沿用用户 Google Drive 默认设置；Agent 未把文件夹设为公开链接。HTML 报告若需完整相对图片资源，请下载 `rea-reference-complete.zip` 后解压打开。
+HTML 报告若需完整相对图片资源，请下载 `rea-reference-complete.zip` 后解压打开。
