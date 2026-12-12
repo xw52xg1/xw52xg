@@ -1,0 +1,16 @@
+# round6 / 08 优菈-霜长过誓言
+
+One standalone mixed-media archive painting, extremely tall narrow vertical composition (roughly 43:96). Own visual language — a paper archive with a cut window: ground of warm oat cotton-rag paper; a torn-open window in the paper reveals a fully painted scene behind it, which gives real depth; the paper layers sit in front with soft cast shadows; translucent vellum pockets holding pressed specimens; crumbs of gold leaf; a linen-bound spine with visible stitching down one edge; small colour swatch strips and a blind-embossed hairline border; a faint frottage of woodgrain. Along the outer edge runs a pasted card: a cream laid-paper label, full height, about one quarter of the width, laid over the painting with a crisp shadow under its hand-torn deckled edge; visible paper fibres, faint horizontal chain lines, one strip of striped linen tape crossing it near the top, red thread stitches along the torn edge, two small blank paper scraps pasted at an angle near its foot, a pressed petal and two crumbs of gold leaf. The card is a designed band of quiet texture with generous unpainted space along its length — never a bare flat rectangle. The paper and the slip must carry no lettering of any kind — no headlines, no labels, no numbers, no stamps, no seal, no signature, no watermark. Rendering must be warm, rich and luminous: cream and oat paper against deep umber shadow, one saturated colour story per sheet, directional warm light with soft falloff, painterly depth and clear tonal contrast. The figure is anime fan illustration in Genshin Impact style, drawn with a fine ink line, translucent watercolor wash and soft opaque gouache modelling over the face, hands and key fabric folds, so the portrait reads lush and dimensional; visible linework kept in hair and cloth; warm rim light against cool shadow; painted inside the paper window. Eula: pale ice-blue hair with a dark blue ornament, cold blue eyes, navy and black fencing coat with silver filigree, a white cravat, one gloved hand on a rapier hilt; standing three-quarter, head turned back over her shoulder, proud expression.
+
+Behind the window: a frozen courtyard at night, ice on the fountain, moonlight through frosted branches, cold blue with one warm window far off.
+
+Paper layer: pressed blue flower, silver leaf flakes, frost-white gouache marks, navy wool swatch, stitched linen spine. Colour story: ice blue on slate. Half-body or knee-up framing, face about one fifth of the frame height, large expressive eyes with detailed irises and soft eyelids, fine translucent hair strands. Full bleed to all edges, no outer frame, no UI. The paper window and the figure stay within the left three quarters; the pasted card keeps its length calm and unpainted; the figure never overlaps the card.
+
+TYPESET
+=======
+中文竖栏：霜长过誓言
+英文侧栏：frost outlasts every vow
+纸印单字：霜
+材料行：冻花 · 银箔 · 霜痕（frozen flower, silver leaf, frost）
+贴片：场景小照片（画面 0.25–0.51 W / 0.16–0.32 H 处截取）＋ 三枚取色卡
+索引：08 / 10

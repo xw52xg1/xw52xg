@@ -12,6 +12,7 @@ import orig_prompts as r2       # noqa: E402  第二轮：纸本档案 · 淡彩
 import orig2_prompts as r22     # noqa: E402  第三轮：纸本档案 · 窗中光
 import orig3_prompts as r23     # noqa: E402  第四轮：纸本档案 · 窗中光（双语）
 import orig4_prompts as r24    # noqa: E402  第五轮：纸本档案 · 窗中光（签条版）
+import orig5_prompts as r25    # noqa: E402  第六轮：纸本档案 · 窗中光（档案夹版）
 
 OUT = os.path.join(ROOT, "skills", "prompts")
 
@@ -92,6 +93,22 @@ def main():
                     f"TYPESET\n=======\n中文竖栏：{t[1]}\n英文侧栏：{t[2]}\n纸印单字：{t[3]}\n"
                     f"材料行：{M5[key][0]}（{M5[key][1]}）\n索引：{key} / 10\n")
     print(f"round5-paper-window-slip: {len(r24.PROMPTS)} 条")
+
+    # round6：档案夹版，卡纸加宽到四分之一，贴照片 + 取色卡
+    d6 = os.path.join(OUT, "round6-paper-window-file")
+    os.makedirs(d6, exist_ok=True)
+    with open(os.path.join(d6, "_shared.txt"), "w", encoding="utf-8") as f:
+        f.write("SHARED HEAD\n===========\n" + r25.HEAD + "\n\nSHARED TAIL\n===========\n" + r25.TAIL + "\n")
+    from orig5_typeset import TEXT as T6, MATERIALS as M6
+    for key in sorted(r25.PROMPTS):
+        t = T6[key]
+        with open(os.path.join(d6, f"{key}.txt"), "w", encoding="utf-8") as f:
+            f.write(f"# round6 / {key} {t[0]}\n\n{r25.full_prompt(key)}\n\n"
+                    f"TYPESET\n=======\n中文竖栏：{t[1]}\n英文侧栏：{t[2]}\n纸印单字：{t[3]}\n"
+                    f"材料行：{M6[key][0]}（{M6[key][1]}）\n"
+                    f"贴片：场景小照片（画面 0.25–0.51 W / 0.16–0.32 H 处截取）＋ 三枚取色卡\n"
+                    f"索引：{key} / 10\n")
+    print(f"round6-paper-window-file: {len(r25.PROMPTS)} 条")
 
 
 if __name__ == "__main__":

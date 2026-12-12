@@ -1,0 +1,282 @@
+[
+  {
+    "index": "01",
+    "title": "胡桃-灯下无旧事",
+    "cn": "灯下无旧事",
+    "en": "nothing under the lantern is old",
+    "seal": "灯",
+    "materials": "压梅 · 红绸 · 淡墨",
+    "swatches": [
+      "#1F110B",
+      "#562616",
+      "#B28E67"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_01-胡桃-灯下无旧事_688x1536.png",
+    "small_sha256": "dcd1991809a3becaa99075802e282ad638cb5b38bdbe163930d41783ac0808d6",
+    "big": "20261212_V3O5_01-胡桃-灯下无旧事_2064x4608.jpg",
+    "big_sha256": "361be34684051346e6cb0db4c16946746dafc5ae261db8ce00d0a6379c357fd1",
+    "big_bytes": 4345987
+  },
+  {
+    "index": "02",
+    "title": "刻晴-雷先于心",
+    "cn": "雷先于心",
+    "en": "thunder arrives before the thought",
+    "seal": "雷",
+    "materials": "干紫花 · 铜线 · 墨格",
+    "swatches": [
+      "#281E2D",
+      "#654F61",
+      "#4A3852"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_02-刻晴-雷先于心_688x1536.png",
+    "small_sha256": "40c6ea31fb0bb76acd76508fd997ef70ddce2bee3a1edaf67fd9fa5341c81c40",
+    "big": "20261212_V3O5_02-刻晴-雷先于心_2064x4608.jpg",
+    "big_sha256": "a84d8fba063ea30506e50cad4f9a88540dbe176defece64cdf2e16126013a615",
+    "big_bytes": 4435830
+  },
+  {
+    "index": "03",
+    "title": "雷电将军-永恒一瞬",
+    "cn": "永恒一瞬",
+    "en": "eternity takes only a moment",
+    "seal": "恒",
+    "materials": "紫藤 · 金屑 · 靛绸",
+    "swatches": [
+      "#654A4B",
+      "#AE8C69",
+      "#4D3228"
+    ],
+    "source_size": [
+      842,
+      1869
+    ],
+    "crop": [
+      837,
+      1869,
+      2,
+      0
+    ],
+    "small": "20261212_V3O5_03-雷电将军-永恒一瞬_688x1536.png",
+    "small_sha256": "6483677e9c711b12f6f45306261707a10fabfbd2352f1833e0a6f85ca30f6f54",
+    "big": "20261212_V3O5_03-雷电将军-永恒一瞬_2064x4608.jpg",
+    "big_sha256": "85299c67835c631f0adf0665487a605851e35966f0e848422c4f7942e55904ef",
+    "big_bytes": 4314674
+  },
+  {
+    "index": "04",
+    "title": "八重神子-签上无真言",
+    "cn": "签上无真言",
+    "en": "the fortune never tells the truth",
+    "seal": "签",
+    "materials": "樱瓣 · 红线 · 锦样",
+    "swatches": [
+      "#AD5B48",
+      "#59271F",
+      "#2C1411"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_04-八重神子-签上无真言_688x1536.png",
+    "small_sha256": "06b5dfe728dff6fcdc8f61892ec0389da02929af6bfd7bc14acb127293f21f7f",
+    "big": "20261212_V3O5_04-八重神子-签上无真言_2064x4608.jpg",
+    "big_sha256": "40db0bd56c05e9971dec92d114e0952f29151bf3772f890bd9bc79cb17526c84",
+    "big_bytes": 4056485
+  },
+  {
+    "index": "05",
+    "title": "夜兰-骰子比人真",
+    "cn": "骰子比人真",
+    "en": "the dice are more honest than we are",
+    "seal": "骰",
+    "materials": "纸牌 · 青瓶 · 细条",
+    "swatches": [
+      "#4A3624",
+      "#AF8C66",
+      "#634C33"
+    ],
+    "source_size": [
+      841,
+      1870
+    ],
+    "crop": [
+      838,
+      1870,
+      1,
+      0
+    ],
+    "small": "20261212_V3O5_05-夜兰-骰子比人真_688x1536.png",
+    "small_sha256": "21bc696117505925f4ed5d49ee0f4c63d8be4827c8933aacbb60c794c701392e",
+    "big": "20261212_V3O5_05-夜兰-骰子比人真_2064x4608.jpg",
+    "big_sha256": "6f48563983347d505a92436b4ff3dcf0f6295933dedb5ed4904fda6f4b664f52",
+    "big_bytes": 4490163
+  },
+  {
+    "index": "06",
+    "title": "申鹤-雪不问来路",
+    "cn": "雪不问来路",
+    "en": "snow never asks where you came from",
+    "seal": "雪",
+    "materials": "白梅 · 红绳 · 朱砂",
+    "swatches": [
+      "#AC8D6A",
+      "#907459",
+      "#614B34"
+    ],
+    "source_size": [
+      841,
+      1870
+    ],
+    "crop": [
+      838,
+      1870,
+      1,
+      0
+    ],
+    "small": "20261212_V3O5_06-申鹤-雪不问来路_688x1536.png",
+    "small_sha256": "f0f2eea202b22c9969b342e7204c2ad20a71785caf4fd931d945745e64d3ec8b",
+    "big": "20261212_V3O5_06-申鹤-雪不问来路_2064x4608.jpg",
+    "big_sha256": "8dd1f5ab8a92f84d718a109f7b3b68c82148bb05c52734fbe10c3b2ae2880667",
+    "big_bytes": 4302765
+  },
+  {
+    "index": "07",
+    "title": "凝光-金亦有记性",
+    "cn": "金亦有记性",
+    "en": "gold remembers every hand",
+    "seal": "金",
+    "materials": "金箔 · 桂花 · 缎片",
+    "swatches": [
+      "#B38A5D",
+      "#D7B587",
+      "#7B5C43"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_07-凝光-金亦有记性_688x1536.png",
+    "small_sha256": "d7950c2358386feec52fa4060297be9b44366427ac351aed8c60d2a9137d6733",
+    "big": "20261212_V3O5_07-凝光-金亦有记性_2064x4608.jpg",
+    "big_sha256": "af0f00fab59cb4ba81731e84c41a103a69bb6a783de3b40cd73956e8a67c65be",
+    "big_bytes": 4632138
+  },
+  {
+    "index": "08",
+    "title": "优菈-霜长过誓言",
+    "cn": "霜长过誓言",
+    "en": "frost outlasts every vow",
+    "seal": "霜",
+    "materials": "冻花 · 银箔 · 霜痕",
+    "swatches": [
+      "#29364B",
+      "#AA8F6B",
+      "#866439"
+    ],
+    "source_size": [
+      838,
+      1877
+    ],
+    "crop": [
+      838,
+      1871,
+      0,
+      3
+    ],
+    "small": "20261212_V3O5_08-优菈-霜长过誓言_688x1536.png",
+    "small_sha256": "eb2a2f72e8e242e832aba664ccb0019c26237b4d4b055bb83b2010fb1c6e4a55",
+    "big": "20261212_V3O5_08-优菈-霜长过誓言_2064x4608.jpg",
+    "big_sha256": "f5effaba26477db1b789f934a9c8a95a5f298f380278838a6831a9fc20416268",
+    "big_bytes": 5111701
+  },
+  {
+    "index": "09",
+    "title": "神里绫人-茶凉得正好",
+    "cn": "茶凉得正好",
+    "en": "the tea cools at exactly the right moment",
+    "seal": "茶",
+    "materials": "竹叶 · 瓷片 · 青瓷",
+    "swatches": [
+      "#363943",
+      "#C5A479",
+      "#737D86"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_09-神里绫人-茶凉得正好_688x1536.png",
+    "small_sha256": "ad80d67710caa2618c33fe544688913035864c366620c421303d0f30c6691096",
+    "big": "20261212_V3O5_09-神里绫人-茶凉得正好_2064x4608.jpg",
+    "big_sha256": "0a8966d457a59a07454a79d32ee5d899b012c1726f95640fdd199f2500b168d4",
+    "big_bytes": 4562683
+  },
+  {
+    "index": "10",
+    "title": "提纳里-叶各有其名",
+    "cn": "叶各有其名",
+    "en": "every leaf keeps its own name",
+    "seal": "叶",
+    "materials": "叶标本 · 种荚 · 麻线",
+    "swatches": [
+      "#1C1C0E",
+      "#534824",
+      "#D6B787"
+    ],
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O5_10-提纳里-叶各有其名_688x1536.png",
+    "small_sha256": "e0a789b72360ce5ecc71490aadc6d27585bfc163de5ea75c533ba8ac444ce2fd",
+    "big": "20261212_V3O5_10-提纳里-叶各有其名_2064x4608.jpg",
+    "big_sha256": "091a903516d2bfbe1554a1b8838190d4779f50eca3efc2a8a44783d3ce2ba386",
+    "big_bytes": 4874923
+  }
+]
