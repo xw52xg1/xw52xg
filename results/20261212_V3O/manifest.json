@@ -1,0 +1,272 @@
+[
+  {
+    "index": "01",
+    "title": "芙宁娜-潮汐标本",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_01-芙宁娜-潮汐标本_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "cb3f3eb3fc002e40ccd2d7ddcbeb005d2efaef8abe9d0aaf701e840b92e851dd",
+    "big": "20261212_V3O_01-芙宁娜-潮汐标本_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "cced217e21108b50347c7d48b60d09702eed867ae4f31c06cdb6e3ac2a06e838",
+    "big_bytes": 3853222
+  },
+  {
+    "index": "02",
+    "title": "娜维娅-黄铜标本",
+    "source_size": [
+      841,
+      1871
+    ],
+    "crop": [
+      838,
+      1871,
+      1,
+      0
+    ],
+    "small": "20261212_V3O_02-娜维娅-黄铜标本_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "db9eb2194faa4e5c399ec39a86e43f167cf15bf18e96da2ad8e7b089e38dd339",
+    "big": "20261212_V3O_02-娜维娅-黄铜标本_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "c1911b1faad82452722093317d21636229714193c7f4990e308a31d664ceb627",
+    "big_bytes": 4411303
+  },
+  {
+    "index": "03",
+    "title": "钟离-岩层切片",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_03-钟离-岩层切片_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "593d49aa40e0dfb1bb065743e98634de242ca8c123d36c22db6be644618792ec",
+    "big": "20261212_V3O_03-钟离-岩层切片_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "1666f79f8cac23724b78a2552a02cfb638f2af75d36e6780bf9bde73ee7c6b13",
+    "big_bytes": 4293423
+  },
+  {
+    "index": "04",
+    "title": "甘雨-清心甘露",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_04-甘雨-清心甘露_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "51dd7b4593f98ec256ef2171ea032f7f2884967201f8e76ed2c563e5284c138e",
+    "big": "20261212_V3O_04-甘雨-清心甘露_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "dc629d0351d708decdd57bf82f5eee53378026f4c545880342437d928dc815ca",
+    "big_bytes": 4270918
+  },
+  {
+    "index": "05",
+    "title": "阿蕾奇诺-烬羽档案",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_05-阿蕾奇诺-烬羽档案_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "9c32157bd140dfba3a0a01b3a849d96bb56cb95cdba1aa11165c02e718fb5249",
+    "big": "20261212_V3O_05-阿蕾奇诺-烬羽档案_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "72943c05dc5c854eb34e626dd7ab35be8e1ad57d05db5078dc9901e65baaf876",
+    "big_bytes": 3808413
+  },
+  {
+    "index": "06",
+    "title": "玛薇卡-织物火纹",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_06-玛薇卡-织物火纹_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "d89cd8927d2d1d87c6030091a1da3daec4bd46bc7bb9f01a0e71842f88768cdb",
+    "big": "20261212_V3O_06-玛薇卡-织物火纹_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "25712fb1962479c5c27ad871a54451db35b89ef2e69d9ef3cab617c3f40511a7",
+    "big_bytes": 4676577
+  },
+  {
+    "index": "07",
+    "title": "心海-深潮图谱",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_07-心海-深潮图谱_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "15ad2fc5ca28106d6ca59e0c21ea5e2af4e2f8b3cdd7b45e8fcbcc8bc2d8f526",
+    "big": "20261212_V3O_07-心海-深潮图谱_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "aeb0f09266e75b955905822712ee270b12908e26eeb46b11a773aa6a7b848185",
+    "big_bytes": 4540095
+  },
+  {
+    "index": "08",
+    "title": "绫华-雪见和纸",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_08-绫华-雪见和纸_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "f4e4df88af0e2cc21b040abe69536f859021495954e564a14bd450487a6c533f",
+    "big": "20261212_V3O_08-绫华-雪见和纸_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "6e7030ca5e5a2a5415ab6c7b0a15cae8ef91caafce5b5699898264c6cef6904b",
+    "big_bytes": 4618941
+  },
+  {
+    "index": "09",
+    "title": "纳西妲-草本图鉴",
+    "source_size": [
+      840,
+      1873
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      0
+    ],
+    "small": "20261212_V3O_09-纳西妲-草本图鉴_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "290b395964397e8b70020b590eafef4986da2493b66ff20180d9d53995dac58b",
+    "big": "20261212_V3O_09-纳西妲-草本图鉴_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "9e5abc2e74ddbfaa47288afb71170ed81297dcd0c36aefcd35c191296f881878",
+    "big_bytes": 3741597
+  },
+  {
+    "index": "10",
+    "title": "那维莱特-水脉图",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O_10-那维莱特-水脉图_688x1536.png",
+    "small_size": [
+      688,
+      1536
+    ],
+    "small_sha256": "91c92510fecf15b3706527bbd766fc1e92242e2ba1333e36044ce79cf0e1dab7",
+    "big": "20261212_V3O_10-那维莱特-水脉图_2064x4608.jpg",
+    "big_size": [
+      2064,
+      4608
+    ],
+    "big_sha256": "2488991b880b80f92e1d159ade2af2490e3ea8f1351de525194eb130027be8a0",
+    "big_bytes": 4484068
+  }
+]

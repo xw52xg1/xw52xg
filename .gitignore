@@ -5,3 +5,7 @@ out/
 work/src/
 work/manifest.json
 __pycache__/
+
+# 新一套：生成源与压缩包不进仓库，结果图要进
+work/orig/src/
+results/**/*.zip
