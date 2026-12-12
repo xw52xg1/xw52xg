@@ -1,0 +1,80 @@
+{
+  "film": "B",
+  "video": "out/filmB_9x16.mp4",
+  "probe": {
+    "duration": 53.98,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "audio_hz": 48000,
+    "audio_kbps": 193
+  },
+  "frame_stats": [
+    {
+      "t": 4.32,
+      "mean": 23.6,
+      "std": 29.0
+    },
+    {
+      "t": 13.49,
+      "mean": 19.7,
+      "std": 23.0
+    },
+    {
+      "t": 22.67,
+      "mean": 21.0,
+      "std": 27.0
+    },
+    {
+      "t": 31.31,
+      "mean": 21.9,
+      "std": 27.8
+    },
+    {
+      "t": 39.95,
+      "mean": 20.0,
+      "std": 23.3
+    },
+    {
+      "t": 48.58,
+      "mean": 19.1,
+      "std": 23.3
+    }
+  ],
+  "black_or_blank_frames": [],
+  "loudness": {
+    "integrated_lufs": -16.4,
+    "true_peak_dbfs": -1.5
+  },
+  "captions": {
+    "lines": 9,
+    "covered_seconds": 53.99,
+    "coverage_ratio": 1.0,
+    "max_line_chars": 46,
+    "gaps_over_0.65s": [],
+    "last_end": 53.99,
+    "video_duration": 53.98
+  },
+  "determinism": {
+    "max_pixel_delta": 0,
+    "identical": true,
+    "frames": [
+      {
+        "t": 1.0,
+        "max_pixel_delta": 0
+      },
+      {
+        "t": 6.0,
+        "max_pixel_delta": 0
+      },
+      {
+        "t": 14.0,
+        "max_pixel_delta": 0
+      },
+      {
+        "t": 22.0,
+        "max_pixel_delta": 0
+      }
+    ]
+  }
+}

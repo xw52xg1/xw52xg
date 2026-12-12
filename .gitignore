@@ -8,8 +8,7 @@ renders/_probe.png
 renders/log_*.log
 out/*.part.mp4
 pipeline/out/*.part.mp4
-__pycache__/
 ip_film/out/*.part.mp4
 ip_film/renders/frames_*/
-ip_film/renders/.9x16.lock
-ip_film/renders/.16x9.lock
+ip_film/renders/*.lock
+__pycache__/
