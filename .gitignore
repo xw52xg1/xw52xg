@@ -1,0 +1,8 @@
+# cloned third-party sources & local toolchains (results only go to Git/Drive)
+repos/
+demo-*/
+tools/
+.venv-*/
+node_modules/
+results/tmp/
+*.log
