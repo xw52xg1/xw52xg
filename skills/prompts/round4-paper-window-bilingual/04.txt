@@ -1,0 +1,14 @@
+# round4 / 04 八重神子-签上无真言
+
+One standalone mixed-media archive painting, extremely tall narrow vertical composition (roughly 43:96). Own visual language — a paper archive with a cut window: ground of warm oat cotton-rag paper; a torn-open window in the paper reveals a fully painted scene behind it, which gives real depth; the paper layers sit in front with soft cast shadows; translucent vellum pockets holding pressed specimens; crumbs of gold leaf; a linen-bound spine with visible stitching down one edge; small colour swatch strips and a blind-embossed hairline border; a faint frottage of woodgrain. The paper must carry no lettering of any kind — no headlines, no labels, no numbers, no stamps, no seal, no signature, no watermark; keep one quiet margin of plain paper along the outer edge, about one fifth of the width, free of props and gold leaf, reserved as empty space. Rendering must be warm, rich and luminous: cream and oat paper against deep umber shadow, one saturated colour story per sheet, directional warm light with soft falloff, painterly depth and clear tonal contrast. The figure is anime fan illustration in Genshin Impact style, drawn with a fine ink line, translucent watercolor wash and soft opaque gouache modelling over the face, hands and key fabric folds, so the portrait reads lush and dimensional; visible linework kept in hair and cloth; warm rim light against cool shadow; painted inside the paper window. Yae Miko: voluminous pink hair with two ear-like tufts, violet eyes, white and red shrine robe with wide sleeves and gold ornaments; seated cross-legged among cushions, holding a brush, teasing half-smile toward the viewer.
+
+Behind the window: a shrine corridor at dusk with hanging ema plaques and a paper lantern, cherry petals drifting, warm rose light with cool shadow at the far end.
+
+Paper layer: pressed cherry blossom, a red thread stitched through a paper band, salmon wash, brocade swatch, stitched linen spine. Colour story: rose on ash. Half-body or knee-up framing, face about one fifth of the frame height, large expressive eyes with detailed irises and soft eyelids, fine translucent hair strands. Full bleed to all edges, no outer frame, no UI. Leave the reserved margin clean and empty.
+
+TYPESET
+=======
+中文竖栏：签上无真言
+英文侧栏：the fortune never tells the truth
+纸印单字：签
+索引：04 / 10

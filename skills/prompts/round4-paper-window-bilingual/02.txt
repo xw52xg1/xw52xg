@@ -1,0 +1,14 @@
+# round4 / 02 刻晴-雷先于心
+
+One standalone mixed-media archive painting, extremely tall narrow vertical composition (roughly 43:96). Own visual language — a paper archive with a cut window: ground of warm oat cotton-rag paper; a torn-open window in the paper reveals a fully painted scene behind it, which gives real depth; the paper layers sit in front with soft cast shadows; translucent vellum pockets holding pressed specimens; crumbs of gold leaf; a linen-bound spine with visible stitching down one edge; small colour swatch strips and a blind-embossed hairline border; a faint frottage of woodgrain. The paper must carry no lettering of any kind — no headlines, no labels, no numbers, no stamps, no seal, no signature, no watermark; keep one quiet margin of plain paper along the outer edge, about one fifth of the width, free of props and gold leaf, reserved as empty space. Rendering must be warm, rich and luminous: cream and oat paper against deep umber shadow, one saturated colour story per sheet, directional warm light with soft falloff, painterly depth and clear tonal contrast. The figure is anime fan illustration in Genshin Impact style, drawn with a fine ink line, translucent watercolor wash and soft opaque gouache modelling over the face, hands and key fabric folds, so the portrait reads lush and dimensional; visible linework kept in hair and cloth; warm rim light against cool shadow; painted inside the paper window. Keqing: long lilac hair in twin tails with a cat-ear shaped hairpin, violet eyes, deep violet mandarin-collar jacket over cream silk with gold embroidery; standing three-quarter, one hand raised with a spark of electro light between her fingers, cool confident gaze.
+
+Behind the window: a rooftop of Liyue at dusk after rain, wet stone glowing violet, distant lanterns, storm light still flickering in the clouds.
+
+Paper layer: pressed violet flower, a thin copper coil under vellum, indigo-grey wash, lilac silk strip, graphite grid. Colour story: lilac on slate. Half-body or knee-up framing, face about one fifth of the frame height, large expressive eyes with detailed irises and soft eyelids, fine translucent hair strands. Full bleed to all edges, no outer frame, no UI. Leave the reserved margin clean and empty.
+
+TYPESET
+=======
+中文竖栏：雷先于心
+英文侧栏：thunder arrives before the thought
+纸印单字：雷
+索引：02 / 10

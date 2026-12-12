@@ -1,0 +1,14 @@
+# round4 / 09 神里绫人-茶凉得正好
+
+One standalone mixed-media archive painting, extremely tall narrow vertical composition (roughly 43:96). Own visual language — a paper archive with a cut window: ground of warm oat cotton-rag paper; a torn-open window in the paper reveals a fully painted scene behind it, which gives real depth; the paper layers sit in front with soft cast shadows; translucent vellum pockets holding pressed specimens; crumbs of gold leaf; a linen-bound spine with visible stitching down one edge; small colour swatch strips and a blind-embossed hairline border; a faint frottage of woodgrain. The paper must carry no lettering of any kind — no headlines, no labels, no numbers, no stamps, no seal, no signature, no watermark; keep one quiet margin of plain paper along the outer edge, about one fifth of the width, free of props and gold leaf, reserved as empty space. Rendering must be warm, rich and luminous: cream and oat paper against deep umber shadow, one saturated colour story per sheet, directional warm light with soft falloff, painterly depth and clear tonal contrast. The figure is anime fan illustration in Genshin Impact style, drawn with a fine ink line, translucent watercolor wash and soft opaque gouache modelling over the face, hands and key fabric folds, so the portrait reads lush and dimensional; visible linework kept in hair and cloth; warm rim light against cool shadow; painted inside the paper window. Kamisato Ayato: pale blue-white hair, pale violet eyes, a white and indigo formal robe with silver trim, a boba cup set aside; standing three-quarter, one hand behind his back, the other holding a small porcelain cup, faintly amused, composed gaze.
+
+Behind the window: a quiet pavilion over water in the afternoon, rain rings on the pond, bamboo shadow on paper screens, cool blue-green with a warm tea light.
+
+Paper layer: pressed bamboo leaf, a porcelain shard under vellum, pale green wash, indigo silk strip, stitched linen spine. Colour story: celadon on ink. Half-body or knee-up framing, face about one fifth of the frame height, large expressive eyes with detailed irises and soft eyelids, fine translucent hair strands. Full bleed to all edges, no outer frame, no UI. Leave the reserved margin clean and empty.
+
+TYPESET
+=======
+中文竖栏：茶凉得正好
+英文侧栏：the tea cools at exactly the right moment
+纸印单字：茶
+索引：09 / 10

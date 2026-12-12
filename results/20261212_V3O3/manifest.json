@@ -1,0 +1,200 @@
+[
+  {
+    "index": "01",
+    "title": "胡桃-灯下无旧事",
+    "cn": "灯下无旧事",
+    "en": "nothing under the lantern is old",
+    "seal": "灯",
+    "source_size": [
+      837,
+      1879
+    ],
+    "crop": [
+      837,
+      1869,
+      0,
+      5
+    ],
+    "small": "20261212_V3O3_01-胡桃-灯下无旧事_688x1536.png",
+    "small_sha256": "4ffac4b1b37073e2c695d76eacb0c6b3f5c476258040afb72ec31507602932dd",
+    "big": "20261212_V3O3_01-胡桃-灯下无旧事_2064x4608.jpg",
+    "big_sha256": "c057bf866c2ef6138bafabe3ca2dbfc6feb4003295f1698132f7a64f98fb59d9",
+    "big_bytes": 4351573
+  },
+  {
+    "index": "02",
+    "title": "刻晴-雷先于心",
+    "cn": "雷先于心",
+    "en": "thunder arrives before the thought",
+    "seal": "雷",
+    "source_size": [
+      841,
+      1871
+    ],
+    "crop": [
+      838,
+      1871,
+      1,
+      0
+    ],
+    "small": "20261212_V3O3_02-刻晴-雷先于心_688x1536.png",
+    "small_sha256": "5ca6e3731da3ace22b77bd227c9856b07359672f50ec320684a5ec6ab06acbad",
+    "big": "20261212_V3O3_02-刻晴-雷先于心_2064x4608.jpg",
+    "big_sha256": "8db2c66031922aa4c6d6e4c6fa8d122e9ec3e4d348dcbbe9a63afab1557dab72",
+    "big_bytes": 4487015
+  },
+  {
+    "index": "03",
+    "title": "雷电将军-永恒一瞬",
+    "cn": "永恒一瞬",
+    "en": "eternity takes only a moment",
+    "seal": "恒",
+    "source_size": [
+      853,
+      1844
+    ],
+    "crop": [
+      826,
+      1844,
+      13,
+      0
+    ],
+    "small": "20261212_V3O3_03-雷电将军-永恒一瞬_688x1536.png",
+    "small_sha256": "d21d6dc3dfa64e67efcb26764c8dfba5daf2a8b208da26cc28b12e574cc283b2",
+    "big": "20261212_V3O3_03-雷电将军-永恒一瞬_2064x4608.jpg",
+    "big_sha256": "1c52faabc022d34e93f7f6cad5948e924d07830464471832f229791a809d7c56",
+    "big_bytes": 4267735
+  },
+  {
+    "index": "04",
+    "title": "八重神子-签上无真言",
+    "cn": "签上无真言",
+    "en": "the fortune never tells the truth",
+    "seal": "签",
+    "source_size": [
+      841,
+      1871
+    ],
+    "crop": [
+      838,
+      1871,
+      1,
+      0
+    ],
+    "small": "20261212_V3O3_04-八重神子-签上无真言_688x1536.png",
+    "small_sha256": "43374cfb815ffa9f071c6b7a3da56cb9ffdc97001a6f328217d35608f1ea6f3b",
+    "big": "20261212_V3O3_04-八重神子-签上无真言_2064x4608.jpg",
+    "big_sha256": "9c57f51d881666b1130258f66bcba501b2baf90bc933a68352fca463c39bfac2",
+    "big_bytes": 4141393
+  },
+  {
+    "index": "05",
+    "title": "夜兰-骰子比人真",
+    "cn": "骰子比人真",
+    "en": "the dice are more honest than we are",
+    "seal": "骰",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O3_05-夜兰-骰子比人真_688x1536.png",
+    "small_sha256": "afbf5ff7fe27f5831ea78285946fb359cc254ac1aa43e8d295b39b827142aee5",
+    "big": "20261212_V3O3_05-夜兰-骰子比人真_2064x4608.jpg",
+    "big_sha256": "5f400c5c1c55ed125f8310d2dd3476229f29896d0893e7a505757bde73a59d2b",
+    "big_bytes": 4154853
+  },
+  {
+    "index": "06",
+    "title": "申鹤-雪不问来路",
+    "cn": "雪不问来路",
+    "en": "snow never asks where you came from",
+    "seal": "雪",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O3_06-申鹤-雪不问来路_688x1536.png",
+    "small_sha256": "794ac8628ae90e4b8100845141fecf9f95a6f3a512b1ef8392d9c71b31f050d3",
+    "big": "20261212_V3O3_06-申鹤-雪不问来路_2064x4608.jpg",
+    "big_sha256": "2fd05d884018d70523f509b064ffe4a2feba0b37577e34700916e5b94d5073ce",
+    "big_bytes": 3926442
+  },
+  {
+    "index": "07",
+    "title": "凝光-金亦有记性",
+    "cn": "金亦有记性",
+    "en": "gold remembers every hand",
+    "seal": "金",
+    "source_size": [
+      837,
+      1879
+    ],
+    "crop": [
+      837,
+      1869,
+      0,
+      5
+    ],
+    "small": "20261212_V3O3_07-凝光-金亦有记性_688x1536.png",
+    "small_sha256": "b7488cb4939cead0d26f603a6ee13712d9ce1a6b818ed1aa84cb0fb004173fea",
+    "big": "20261212_V3O3_07-凝光-金亦有记性_2064x4608.jpg",
+    "big_sha256": "eb64d08f7c68c7187280ef376ca65318d71b9c66154a1b18678fd80e81f0ed12",
+    "big_bytes": 4594571
+  },
+  {
+    "index": "08",
+    "title": "优菈-霜长过誓言",
+    "cn": "霜长过誓言",
+    "en": "frost outlasts every vow",
+    "seal": "霜",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O3_08-优菈-霜长过誓言_688x1536.png",
+    "small_sha256": "1d31631734f427d03f650f8a80452640b7185eff76b11dbea478051bc7fac1c1",
+    "big": "20261212_V3O3_08-优菈-霜长过誓言_2064x4608.jpg",
+    "big_sha256": "168b710f8eddad9cd1b06aad7ce6e0e6c653f52d92e01b9b1b8d92152b555348",
+    "big_bytes": 4521487
+  },
+  {
+    "index": "09",
+    "title": "神里绫人-茶凉得正好",
+    "cn": "茶凉得正好",
+    "en": "the tea cools at exactly the right moment",
+    "seal": "茶",
+    "source_size": [
+      839,
+      1875
+    ],
+    "crop": [
+      839,
+      1873,
+      0,
+      1
+    ],
+    "small": "20261212_V3O3_09-神里绫人-茶凉得正好_688x1536.png",
+    "small_sha256": "f9d6e6f6eca80ed6d2f39f679e286d6030d391a8d08bd4698ee1f1d98cc45fdf",
+    "big": "20261212_V3O3_09-神里绫人-茶凉得正好_2064x4608.jpg",
+    "big_sha256": "a8bc6d5ced01776c4c903811d1267a67b06ffca7eb395c81a23728df27e7ff8d",
+    "big_bytes": 4177345
+  }
+]
