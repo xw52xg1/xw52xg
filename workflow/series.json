@@ -1,0 +1,151 @@
+{
+  "series": {
+    "id": "20261212_复古纸艺手记",
+    "title_zh": "复古纸艺手记",
+    "title_en": "Vintage Paper Journal",
+    "date": "2026-12-12",
+    "branch": "arena/18a4db9f-xw52xg",
+    "ratio": [43, 96],
+    "raw_size": [688, 1552],
+    "base_size": [688, 1536],
+    "hd_size": [2064, 4608],
+    "hd_method": "3x Lanczos resampling; not native 4K",
+    "reference_drive_zip": "20261112_V3_01-复古纸艺帖-原片2张.zip",
+    "reference_drive_location": "01-参考原片-四帖分开 (Google Drive file ID intentionally omitted from public source)",
+    "reference_note_url": "https://xhslink.com/o/8Q3Hzw2E1QO",
+    "reference_note_id": "6b1c2213000000000b005a91",
+    "reference_creator": "衰小孩的灵感屋",
+    "reference_scope": "Only the two images from the vintage scrapbook post; no black-gold or piano references mixed in.",
+    "reference_files": ["references/ref-01.jpg", "references/ref-02.jpg"],
+    "generation_note": "Ten standalone image-generation calls were used. The per-turn image-generation limit was then reached; image 02 was corrected locally by perspective-compositing floral material from the same generated image, with no additional model call."
+  },
+  "items": [
+    {
+      "number": "01",
+      "character": "甘雨",
+      "title": "街角速写",
+      "concept_en": "Street-corner Sketchbook",
+      "slug": "ganyu-street-sketchbook",
+      "raw_file": "01-ganyu-street-sketchbook.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Ganyu from Genshin Impact, titled conceptually “Street-corner Sketchbook”. Use the two attached images strictly as style, palette, paper-material and collage-language references, while designing a fresh composition and pose. Match their authentic vintage European travel-scrapbook aesthetic: warm aged ivory rag paper, tea-stained sepia and soft umber watercolor washes, muted dusty blue accents, delicate hand-painted anime face, nuanced violet eyes, translucent fine hair strands, romantic late-19th-century travel clothing, soft daylight and subtle paper fiber. Ganyu is recognizable with long pastel-blue hair, curved dark reddish horns and gentle violet eyes; she wears a tasteful sepia artist beret, cream blouse, brown capelet and long muted skirt. Show her seated sideways at a small wooden easel outside an old European flower-market arcade, three-quarter view, turning toward the viewer with a calm slight smile, holding a paintbrush above a watercolor palette; make her face large and expressive in the upper-middle of the image, not a tiny full-body figure. Build an asymmetric layered collage around and behind her: torn deckle-edge watercolor paper, an old postcard with faded postal cancellation, handwritten letter texture with illegible microprint, one small vintage photo print, pressed white flowers and olive leaves, a tiny burgundy wax seal, an antique street lamp, faded architectural pen lines. Integrate her naturally into the painted street scene so she is not a flat sticker. Keep the collage airy and curated, with breathing room and no heavy uniform border; top 12 percent mostly quiet warm paper texture for phone clock legibility. Extremely tall narrow 43:96 vertical composition (taller than 9:16), full bleed, character and key props safely inside central crop. No readable modern text, no logo, no watermark, no UI, no neon, no glossy black-gold luxury style, no 3D cut-paper diorama, no extra people, no malformed hands.",
+      "design_note": "以参考原片1的画师情境为锚点，改为花市拱廊中的侧身回眸；白花、橄榄枝、街灯与画架形成左右不对称支撑。",
+      "postprocess": {"type": "reframe", "box": [20, 130, 668, 1552], "note": "裁去过多顶部空纸并等比放大至43:96，人物更集中。"},
+      "palette": ["#F3EAD8", "#B69773", "#8FA9BE", "#6D513D", "#7A3040"]
+    },
+    {
+      "number": "02",
+      "character": "尼可",
+      "title": "日报花信",
+      "concept_en": "The Daily Letter",
+      "slug": "nico-daily-letter",
+      "raw_file": "02-nico-daily-letter.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Nicole / Nico (尼可) from Genshin Impact, concept “The Daily Letter”. Use attached reference image 2 as her character-identity reference and both attached images as style, palette and material references, but make a new pose and original collage layout. Preserve her long pale peach-blonde hair, soft light eyes, youthful elegant face and dark ribboned vintage hat identity. Dress her in a refined chocolate-brown and warm-ivory late-Victorian outfit with lace collar, cream blouse, long layered coffee skirt and small cameo brooch. She stands beside the window of an old European newspaper and flower shop, three-quarter view, gently turning a sealed cream envelope in her hands as if she has just received good news, looking toward the viewer with a quiet knowing smile; face prominent in upper-middle. Render in the references’ muted tea-stained sepia watercolor, warm ivory paper, umber ink, dusty blush and subtle sage, with delicate translucent hair strands and visible rag-paper grain. Create a rich asymmetric scrapbook collage reaching close to top and bottom edges: diagonal torn newspaper sheets with faded illegible microprint, an old postmark, a small vintage portrait snapshot pinned at one side, dried baby’s breath and cream roses, a warm glowing brass lantern, a small framed dark chalkboard carrying only faint ornamental chalk flourishes rather than readable words, tickets, lace and a burgundy wax seal. Integrate character and shop background naturally; romantic editorial illustration, not a flat sticker and not a 3D paper craft. Extremely tall narrow 43:96 vertical wallpaper, full bleed, leave only a narrow calm paper area at the very top for clock legibility, key content safe for a 688x1536 center crop. One main person only, no extra people, no malformed hands, no logo, no watermark, no UI, no neon, no glossy modern digital look.",
+      "design_note": "承接参考原片2的旧报、花店、提灯与黑板语汇；改为双手拆读火漆信封的站姿，保持淡桃金长发和深棕帽饰辨识度。",
+      "postprocess": {
+        "type": "botanical_photo_patch",
+        "crop": [0, 8, 688, 1544],
+        "photo_quad": [[555, 179], [652, 195], [625, 345], [530, 326]],
+        "floral_source_box": [0, 965, 180, 1225],
+        "pin_polygon": [[594, 146], [614, 148], [624, 160], [620, 175], [609, 183], [594, 179], [585, 166], [587, 154]],
+        "note": "生成图右上角出现无关历史人物；达到本轮生成上限后，使用同图左下玫瑰区域做透视合成替换照片内芯，并恢复原始别针。"
+      },
+      "palette": ["#F2E8D7", "#7B5842", "#D8B39D", "#A68B62", "#762B3B"]
+    },
+    {
+      "number": "03",
+      "character": "芙宁娜",
+      "title": "歌剧茶叙",
+      "concept_en": "Matinee Tea Notes",
+      "slug": "furina-opera-tea",
+      "raw_file": "03-furina-opera-tea.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Furina from Genshin Impact, concept “Matinee Tea Notes”. Use the two attached images only as style, palette, watercolor and scrapbook-material references; design a new scene and pose. Furina must be recognizable with her short white-to-pale-ice-blue hair, long curled ahoge, expressive heterochromatic blue eyes and small dark-blue top hat, dressed in an elegant vintage ivory, faded navy and muted powder-blue tea salon ensemble with lace cuffs, tailored jacket and long layered skirt. She sits sideways at a small marble table in an old European opera-house tearoom after a matinee, holding a porcelain teacup just below her chest, one gloved hand resting near an open playbill, turning toward the viewer with a lively slightly proud smile; expressive face large in the upper-middle, three-quarter seated composition. Match the references’ aged ivory rag-paper texture, warm sepia and tea-brown watercolor washes, softened dusty-blue accents, fine umber linework, gentle window light and hand-painted delicate features. Surround her with a curated asymmetric collage: torn sheet music with abstract illegible notation, vintage opera tickets, an envelope and faded postal stamp, pressed forget-me-nots and white baby’s breath, a narrow lace scrap, one small instant-photo print of an empty gilded theater, a tiny burgundy wax seal and antique brass theatre binoculars. Rich but breathable layering, no uniform heavy frame; collage extends near top and bottom edges while a small calm paper area remains at top. Extremely tall narrow 43:96 vertical phone wallpaper, full bleed, safe central composition. No modern objects, no extra people, no neon cyan, no glossy black-gold luxury, no 3D paper diorama, no readable AI gibberish headline, no logo, no watermark, no UI, no malformed hands.",
+      "design_note": "以午后歌剧院茶室替代舞台强光；戏票、节目单、望远镜与勿忘我把角色气质转译成同一旧纸体系。",
+      "postprocess": {"type": "trim", "crop": [0, 8, 688, 1544], "note": "原始688×1552仅上下各裁8px，无拉伸。"},
+      "palette": ["#F4ECDD", "#314D70", "#A8C4D8", "#B79A73", "#793444"]
+    },
+    {
+      "number": "04",
+      "character": "雷电将军",
+      "title": "紫藤旧书",
+      "concept_en": "Wisteria and the Old Book",
+      "slug": "raiden-wisteria-library",
+      "raw_file": "04-raiden-wisteria-library.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Raiden Shogun from Genshin Impact, concept “Wisteria and the Old Book”. Use both attached images as strict aesthetic references for vintage sepia watercolor, paper grain and layered scrapbook storytelling, while creating an original composition. Raiden is recognizable with very long deep-purple hair transitioning to a soft braid, violet eyes and a calm reserved expression; she wears a refined muted-plum kimono-inspired vintage dress with ivory collar, dusty mauve shawl and subtle woven patterns, no armor. She sits by the open wooden window of an antiquarian Kyoto bookshop at late afternoon, three-quarter view, an old clothbound book open on her lap and one hand gently holding a pressed wisteria stem between its pages, looking up toward the viewer; face prominent and luminous in the upper-middle. Warm aged ivory and light washi paper, tea-stained umber washes, desaturated violet pigment, fine ink lines, translucent individual hair strands, soft atmospheric sunlight and authentic paper fiber. Build an asymmetric travel-journal collage around her: torn book pages, old correspondence with unreadable fine handwriting, faded postal cancellation, a vintage railway ticket, pressed purple wisteria and fern leaves, a small sepia photograph of a shrine corridor, a dark plum wax seal, a fountain pen and softly glowing paper lantern. Integrate her into the bookstore scene with believable depth; poetic editorial anime watercolor, not neon lightning and not black-gold glamour. Extremely tall narrow 43:96 vertical wallpaper, full bleed, collage near edges with a modest quiet clock-safe area at top. One person only, no extra figures, no malformed hands, no modern UI, no watermark, no logo, no 3D cut-paper look.",
+      "design_note": "放弃雷光与黑金华服，改以京都旧书店、紫藤标本、车票和布面旧书表达静谧永恒。",
+      "postprocess": {"type": "trim", "crop": [0, 8, 688, 1544], "note": "上下各裁8px，保留顶部时钟的出血裁切。"},
+      "palette": ["#E8D7B9", "#665078", "#9B7D91", "#73543C", "#53304F"]
+    },
+    {
+      "number": "05",
+      "character": "八重神子",
+      "title": "樱邮手帖",
+      "concept_en": "Sakura Post Office Journal",
+      "slug": "yae-sakura-post-office",
+      "raw_file": "05-yae-sakura-post-office.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Yae Miko from Genshin Impact, concept “Sakura Post Office Journal”. Use the two attached images strictly as references for their warm vintage scrapbook aesthetic, muted watercolor, sepia paper and layered ephemera; create an original scene and pose. Yae Miko is recognizable with long sakura-pink hair, fox ears, violet eyes and a playful composed expression. She wears a refined faded-rose, cream and tea-brown vintage outfit inspired by a nineteenth-century travelling lady, with lace collar, softly draped shawl and long skirt, while retaining subtle shrine-maiden ribbon details. She leans lightly at the wooden counter of an old countryside post office during cherry-blossom season, three-quarter view, writing a letter with a fountain pen while glancing up at the viewer with a knowing smile; prominent expressive face in the upper-middle, graceful natural hands. Warm aged ivory rag paper, tea-stained umber washes, dusty rose pigment, delicate umber ink lines, translucent fine hair strands, visible paper fibers and soft afternoon window light. Build an asymmetric collage reaching near the edges: old wooden post-office cubbies in the background, torn postcards, faded postal cancellations, twine-tied cream envelopes, a brass postal stamp, pressed sakura and fern, a pink sealing-wax impression, a railway ticket and one small sepia landscape snapshot of a quiet shrine path. Any photo must show scenery only, never a stranger. Curated breathing room rather than a heavy border, modest calm paper near the very top for a phone clock. Extremely tall narrow 43:96 vertical wallpaper, full bleed, central crop safe. No extra people, no neon pink, no glossy modern rendering, no 3D paper diorama, no logo, no watermark, no UI, no malformed hands.",
+      "design_note": "将角色狡黠神态放在写信抬眼的一瞬；樱花邮戳、麻绳信封和鸟居火漆构成邮政叙事。",
+      "postprocess": {"type": "trim", "crop": [0, 8, 688, 1544], "note": "上下各裁8px，无拉伸。"},
+      "palette": ["#F3E7D4", "#C98F96", "#8A5A52", "#B69A76", "#A34E68"]
+    },
+    {
+      "number": "06",
+      "character": "刻晴",
+      "title": "紫罗兰旅图",
+      "concept_en": "Violet Travel Atlas",
+      "slug": "keqing-violet-travel-map",
+      "raw_file": "06-keqing-violet-travel-map.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Keqing from Genshin Impact, concept “Violet Travel Atlas”. Use both attached images as strict visual references for vintage European travel-scrapbook styling, warm sepia watercolor and tactile collage materials, while making a new composition. Keqing is recognizable with her long muted-purple hair arranged in twin loops and high twin tails, rose-violet eyes and alert intelligent expression. She wears a tasteful ivory blouse, dusty-lilac waistcoat and short tailored sepia travel jacket with a long flowing skirt, small ribbon and antique travel accessories, no armor. Place her at a small round table beside the window of an old continental railway station cafe, leaning forward in three-quarter view as she marks a route on an unfolded vintage map with a pencil, then looking up toward the viewer; face large and detailed in the upper-middle. A brass compass, pocket watch, leather satchel and train tickets support the travel story. Match aged ivory rag paper, warm tea-brown washes, desaturated lavender accents, fine ink contours, watercolor blooms, individual translucent hair strands and soft morning light. Assemble an airy asymmetric scrapbook around her: deckle-edge map fragments, old postcard and faded cancellation stamp, pressed violets and small fern leaves, a timetable card with illegible microprint, a burgundy wax seal and one tiny landscape photo of a mountain railway; any photo contains scenery only, no strangers. Character naturally integrated into the cafe, not a sticker. Extremely tall narrow 43:96 vertical phone wallpaper, full bleed, collage close to edges with only a modest clock-safe quiet zone at top. One person only, no extra figures, no neon purple, no black-gold luxury style, no 3D cut-paper craft, no logo, no watermark, no UI, no malformed hands.",
+      "design_note": "用旅行规划者的动作替代统一站姿；地图、指南针、怀表、时刻表和紫罗兰形成高密度下部叙事情景。",
+      "postprocess": {"type": "trim", "crop": [0, 8, 688, 1544], "note": "上下各裁8px，无拉伸。"},
+      "palette": ["#F0E6D3", "#8B789E", "#6E5141", "#6D764E", "#733244"]
+    },
+    {
+      "number": "07",
+      "character": "凝光",
+      "title": "桂香古董札",
+      "concept_en": "Osmanthus Antique Ledger",
+      "slug": "ningguang-osmanthus-antiques",
+      "raw_file": "07-ningguang-osmanthus-antiques.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Ningguang from Genshin Impact, concept “Osmanthus Antique Ledger”. Use the two attached images only as style, palette and scrapbook-material references; create an original composition and avoid any black-gold nightclub aesthetic. Ningguang is recognizable with long porcelain-white hair elegantly pinned with an antique ornament, calm crimson-amber eyes and poised mature expression. She wears an elegant warm-ivory and muted champagne vintage qipao-inspired long dress with a soft taupe shawl, restrained antique-gold embroidery and jade detail. She sits behind an old wooden desk in a sunlit Liyue antique shop, three-quarter view, gently examining a small jade pendant above an open clothbound ledger, lifting her eyes toward the viewer with composed confidence; face prominent in the upper-middle and hands anatomically graceful. Match the references’ aged ivory paper, warm sepia watercolor washes, tea-brown ink, subtle dusty sage and muted honey accents, fine individual hair strands, visible paper fiber and gentle side light. Build an asymmetric layered collage: torn rice-paper and rag-paper sheets, an auction tag with abstract microprint, faded ink seal and postal cancellation, pressed golden osmanthus branches and slender leaves, a small jade hairpin, brass balance scale, an antique brush, a dark red wax seal and one small sepia landscape print of Liyue harbor; any photo shows scenery only. Rich curated editorial storytelling with breathing room, no heavy uniform border, modest quiet paper at top for clock legibility. Extremely tall narrow 43:96 vertical phone wallpaper, full bleed, central crop safe. One person only, no extra figures, no metallic neon, no modern objects, no watermark, no logo, no UI, no 3D paper diorama, no malformed hands.",
+      "design_note": "以古董店鉴玉与账册为动作核心；桂花、天秤、毛笔与港口旧照替代黑金奢华模板。",
+      "postprocess": {"type": "reframe", "box": [24, 172, 664, 1552], "note": "对比标准版与紧凑版后采用紧凑版，减少顶部空纸并放大面部和账册。"},
+      "palette": ["#F4EDDD", "#B59A66", "#7B8B71", "#76543D", "#71342F"]
+    },
+    {
+      "number": "08",
+      "character": "申鹤",
+      "title": "雪山标本帖",
+      "concept_en": "Alpine Herbarium Journal",
+      "slug": "shenhe-alpine-herbarium",
+      "raw_file": "08-shenhe-alpine-herbarium.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Shenhe from Genshin Impact, concept “Alpine Herbarium Journal”. Use both attached images as strict style, paper-texture and vintage-scrapbook references while creating an original scene. Shenhe is recognizable with very long silver-white hair partly braided, pale cool gray-blue eyes and a serene distant expression. She wears an elegant ivory, mist-gray and desaturated slate-blue vintage travelling cloak over a high-collared cream blouse and long layered skirt, with a subtle dark-red cord accent, no armor. She sits beside a frost-edged window in a small alpine botanical station, three-quarter view, gently placing a pressed white mountain flower into an open field herbarium on her lap and turning her calm gaze toward the viewer; face large, delicate and expressive in the upper-middle, natural hands. Keep the whole palette anchored in the references’ warm aged ivory rag paper and tea-stained sepia watercolor, with only muted glacier-blue and sage accents; fine umber lines, translucent individual hair strands, watercolor blooms, visible paper fibers and soft diffused snow light. Build an asymmetric layered travel-journal collage: specimen labels with tiny illegible handwriting, an old alpine map fragment, faded postal cancellation, a vintage mountain-railway ticket, pressed edelweiss, white baby’s breath and pine needles, twine, a small sepia landscape photograph of snowy peaks (scenery only, no people), a warm brass lantern and a small burgundy wax seal. Quiet poetic depth, curated layering rather than a heavy border, collage near the edges with modest clock-safe paper at top. Extremely tall narrow 43:96 vertical wallpaper, full bleed, central crop safe. One person only, no extra figures, no neon ice effects, no modern outdoor gear, no 3D paper craft, no logo, no watermark, no UI, no malformed hands.",
+      "design_note": "冷色角色仍落在暖纸底上；霜花窗、雪绒花标本、少女峰铁路票与暖提灯形成冷暖对照。",
+      "postprocess": {"type": "trim", "crop": [0, 8, 688, 1544], "note": "上下各裁8px，保留满版手账密度。"},
+      "palette": ["#EDE4D3", "#A9BAC0", "#6F7F89", "#8B7654", "#763641"]
+    },
+    {
+      "number": "09",
+      "character": "娜维娅",
+      "title": "蔷薇食谱",
+      "concept_en": "Rose Patisserie Recipe Book",
+      "slug": "navia-rose-patisserie",
+      "raw_file": "09-navia-rose-patisserie.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Navia from Genshin Impact, concept “Rose Patisserie Recipe Book”. Use the two attached images only as references for warm sepia watercolor, vintage European scrapbook paper and delicate hand-painted anime styling; create a fresh composition and pose. Navia is recognizable with long golden-blonde curled hair, bright sapphire-blue eyes and a sunny confident expression, wearing a small caramel-and-cream ribboned hat, ivory lace blouse, muted honey-brown corset-inspired bodice and long layered vintage skirt with restrained rose details. She stands beside a wooden worktable in an old Fontaine patisserie, three-quarter view, holding a handwritten recipe card in one hand and steadying a small decorated rose tart on a porcelain stand with the other, glancing toward the viewer as if inviting them to taste it; prominent expressive face in the upper-middle, anatomically natural hands. Match aged ivory rag-paper texture, warm tea-brown and caramel watercolor washes, dusty rose accents, fine umber linework, translucent hair strands and warm morning window light. Build a rich asymmetric scrapbook collage: torn recipe pages with illegible handwriting, a vintage patisserie receipt and faded postal cancellation, pressed cream and dusty-pink roses, lace, copper measuring spoons, a small whisk, a ribbon-tied pastry box, burgundy wax seal and one tiny sepia photo of an old patisserie storefront (scenery only). Character naturally integrated into the bakery scene, curated breathing room and no uniform heavy border, modest quiet paper at top for phone clock. Extremely tall narrow 43:96 vertical wallpaper, full bleed, safe central composition. One person only, no extra figures, no neon yellow, no glossy modern digital style, no 3D cut-paper diorama, no logo, no watermark, no UI, no malformed hands.",
+      "design_note": "把蔷薇与金黄角色色转成焦糖烘焙坊情境；食谱、玫瑰挞、铜量勺、礼盒和蕾丝形成手作温度。",
+      "postprocess": {"type": "reframe", "box": [10, 60, 678, 1552], "note": "轻度紧凑取景，保留顶部邮戳并缩小空纸比例。"},
+      "palette": ["#F4E8D4", "#D3AC62", "#B87978", "#7A533D", "#75313D"]
+    },
+    {
+      "number": "10",
+      "character": "优菈",
+      "title": "月光舞帖",
+      "concept_en": "Moonlit Dance Card",
+      "slug": "eula-moonlit-dance-card",
+      "raw_file": "10-eula-moonlit-dance-card.png",
+      "prompt": "Create ONE standalone fine-art anime phone wallpaper of Eula from Genshin Impact, concept “Moonlit Dance Card”. Use both attached images strictly as references for their nostalgic sepia watercolor, aged paper and European journal-collage language, while designing an original scene and pose. Eula is recognizable with short-to-medium pale ice-blue hair with an asymmetrical fringe, violet eyes and an elegant reserved expression with a faint softening smile. She wears a refined faded-midnight-blue, ivory and taupe late-Victorian ballroom ensemble with lace collar, fitted jacket bodice, long flowing skirt and a small dark hair ornament, no armor. She stands near a tall moonlit ballroom window just before a dance, shown in a graceful over-the-shoulder three-quarter pose, holding an embossed dance card and a folded ivory fan at waist level, looking back toward the viewer; face prominent and beautifully painted in the upper-middle. Keep the references’ warm aged ivory rag paper, tea-stained sepia and umber watercolor washes, with restrained dusty-blue moonlight accents, fine ink contours, translucent hair strands and tactile paper grain. Surround her with an asymmetric vintage collage: torn sheet music with abstract notation, an old embossed invitation envelope, faded postmark, an antique clock approaching midnight, pressed white baby’s breath and muted blue violets, narrow lace, a silver dance-card pencil, a burgundy wax seal and one small sepia photo of an empty chandelier ballroom (scenery only). Integrate her naturally into the room with soft atmospheric depth; no piano, no modern objects, no neon. Extremely tall narrow 43:96 vertical wallpaper, full bleed, collage near edges with a modest quiet clock-safe area at top. One person only, no dance partner, no extra figures, no malformed hands, no logo, no watermark, no UI, no 3D paper diorama.",
+      "design_note": "以舞会前回眸收尾整套系列；舞帖、折扇、临近午夜怀表、空舞厅照片和蓝紫罗兰保持优雅克制。",
+      "postprocess": {"type": "reframe", "box": [18, 100, 670, 1552], "note": "裁去多余顶部空纸并等比放大，突出回眸神态。"},
+      "palette": ["#F2EADA", "#51657C", "#A5BED0", "#8B735B", "#74303F"]
+    }
+  ]
+}

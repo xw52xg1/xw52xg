@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local reference material and analysis caches
+references/
+image-search/
+
+# Generated artwork and delivery bundles (kept in Google Drive, not public Git)
+work/
+deliverables/
+
+# Large open-source font binary used only for local typesetting
+assets/fonts/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
