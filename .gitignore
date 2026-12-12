@@ -1,0 +1,4 @@
+*.zip
+work/
+google_drive/
+__pycache__/
