@@ -1,0 +1,53 @@
+{
+  "created": "2026-12-12",
+  "source": {
+    "drive_path": "我的云端硬盘/声音素材/一二布布/f5a95fc212054d583d59efbb8e13dc0e.mp4",
+    "local_mount_example_windows": "I:\\我的云端硬盘\\声音素材\\一二布布\\f5a95fc212054d583d59efbb8e13dc0e.mp4",
+    "drive_file_id": "10y4TCVrJe0beO2jlzyNOBzmHvE9tE00a",
+    "drive_folder_id": "1C0ilIAW3o0xZHbu73Q05M72cvxqdCkQH",
+    "size_bytes": 1323469,
+    "sha256": "db939b96b5a1995acf5a0d153506294f6b5c4314cf607aa14a0a0fc588a805c1",
+    "duration_s": 13.63,
+    "media": "320x568 · 30fps · h264 + AAC-HE 44.1kHz stereo · 约 776 kb/s",
+    "content": "小红书（一二的布布熊・橱窗甜物）动画对白：白色角色=一二（女声），棕色熊=布布（男声）；全片持续快乐儿歌风 BGM，含硬烧录中文字幕",
+    "provenance_note": "Drive 内【声音素材/一二布布】只有此一个文件；第12轮上/下篇/全片 mp4 位于其他文件夹（本任务未动用）"
+  },
+  "speaker_attribution": {
+    "method": "逐帧读取硬烧录字幕＋动画口型状态（2fps 抽帧人工判定说话人），辅以 F0 中位数粗判（autocorrelation，含 BGM 干扰）",
+    "白色角色_一二": {
+      "gender": "female",
+      "lines": ["脚后跟好冷啊", "哇暖暖的", "脚后跟不冷啦"],
+      "median_f0_hz": {"yier_l1": 292, "yier_l4": 337, "yier_l5": 360, "yier_ref": 324},
+      "arena_preset_voice": "voice-02（DELIVERY_一二布布第12轮.md：一二固定女声）"
+    },
+    "棕色熊_布布": {
+      "gender": "male",
+      "lines": ["快穿上这个棉拖", "可以包住脚后跟"],
+      "median_f0_hz": {"bubu_l2": 294, "bubu_l3": 315, "bubu_ref": 300},
+      "arena_preset_voice": "voice-03（DELIVERY_一二布布第12轮.md：布布固定男声）"
+    },
+    "confidence": "角色-台词归属高置信（口型+字幕逐帧核对）；性别-音色归属为中高置信（两角色配音都偏高音萌音，差距仅约 25–40Hz，且 BGM 主导能量；与账号名「一二的布布熊」语义及 DELIVERY 文档「一二=女声、布布=男声」一致）",
+    "caveat": "BGM 全程无法用能量门限切分，时间边界按字幕出现帧（±0.1–0.3s）估计；参考音频含 BGM 底噪，仅适合零样本试跑或作少样本微调的起点，高保真克隆建议补充干净素材（见 skill）"
+  },
+  "utterances": [
+    {"file": "refs/yier_l1.wav", "speaker": "一二", "t_start": 0.85, "t_end": 2.35, "text": "脚后跟好冷啊"},
+    {"file": "refs/bubu_l2.wav", "speaker": "布布", "t_start": 2.75, "t_end": 4.70, "text": "快穿上这个棉拖"},
+    {"file": "refs/bubu_l3.wav", "speaker": "布布", "t_start": 4.80, "t_end": 6.35, "text": "可以包住脚后跟"},
+    {"file": "refs/yier_l4.wav", "speaker": "一二", "t_start": 6.85, "t_end": 8.10, "text": "哇暖暖的"},
+    {"file": "refs/yier_l5.wav", "speaker": "一二", "t_start": 8.30, "t_end": 9.65, "text": "脚后跟不冷啦"}
+  ],
+  "references_for_zero_shot": {
+    "yier_ref.wav": {
+      "built_from": ["refs/yier_l1.wav", "refs/yier_l4.wav", "refs/yier_l5.wav"],
+      "duration_s": 4.70,
+      "prompt_text": "脚后跟好冷啊。哇暖暖的。脚后跟不冷啦。"
+    },
+    "bubu_ref.wav": {
+      "built_from": ["refs/bubu_l2.wav", "refs/bubu_l3.wav"],
+      "duration_s": 3.80,
+      "prompt_text": "快穿上这个棉拖。可以包住脚后跟。"
+    }
+  },
+  "audio_processing": "highpass=f=80 + loudnorm(I=-23, TP=-1.5, LRA=11)，mono，44.1kHz wav；refs_denoised/ 另含 afftdn=nr=12 轻度降噪变体（仅削减平稳底噪，消不掉 BGM 旋律）",
+  "recommended_next_step": "在能访问 ModelScope/HF 的机器上按 skill 运行 GPT-SoVITS 零样本/少样本克隆；Drive 内第12轮全片等素材可用于扩充干净训练数据"
+}
