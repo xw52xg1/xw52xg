@@ -4,3 +4,4 @@ ref/
 out/
 work/src/
 work/manifest.json
+__pycache__/
